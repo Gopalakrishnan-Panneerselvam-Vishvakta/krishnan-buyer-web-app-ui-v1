@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Home Care">
+  
+  <defs>
+    <linearGradient id="icon-home-care-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-home-care-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-home-care-utility)"/>
+  <rect x="16" y="28" width="248" height="104" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-chip-icon" data-collection="home-care">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <path d="M104 168v-64q0-30 26-30t26 30v18" fill="none" stroke="#475569" stroke-width="4"/>
+    <rect x="84" y="150" width="52" height="30" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <circle cx="98" cy="180" r="7" fill="#1d4ed8"/><circle cx="124" cy="180" r="7" fill="#1d4ed8"/>
+    <path d="M156 122h34l14 46h-56z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <rect x="216" y="96" width="34" height="76" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M224 112h18M224 128h18M224 144h18" stroke="#3b82f6" stroke-width="2.6"/>
+    <rect x="66" y="184" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-icon-v2 -->
+</svg>

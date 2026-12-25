@@ -1,0 +1,413 @@
+/**
+ * Find Your Offers — experience tokens (OP1). Mirrors moment-program patterns with offer-* prefix.
+ */
+
+.offer-experience--program {
+  background: var(--surface-muted);
+}
+
+.offer-themes-lead {
+  max-width: 42rem;
+}
+
+.offer-themes-lead::after {
+  content: '';
+  display: block;
+  margin-top: 1.25rem;
+  height: 3px;
+  width: 3rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--brand-blue), var(--brand-accent));
+  opacity: 0.85;
+}
+
+/* Program hero */
+.offer-program-hero--premium {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 3px solid var(--brand-accent);
+}
+
+.offer-program-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-size: cover;
+  background-position: center right;
+}
+
+.offer-program-hero__content {
+  position: relative;
+  z-index: 2;
+}
+
+.offer-program-hero__copy {
+  max-width: 44rem;
+}
+
+.offer-program-hero__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: #7fe0de;
+}
+
+.offer-program-hero__title {
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.offer-program-hero__sub {
+  max-width: 38rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+.offer-program-hero__stat-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.offer-program-hero__stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.45rem 0.95rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.offer-program-hero__stat-pill strong {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.offer-program-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.9rem;
+}
+
+.offer-program-hero__cta-primary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  background: var(--brand-accent);
+  padding: 0 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #06283f;
+}
+
+.offer-program-hero__cta-secondary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Pillar cards (program hub) */
+.offer-pillar-card {
+  --offer-accent: #2563eb;
+  position: relative;
+  display: flex;
+  min-height: 11rem;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--offer-accent);
+  background: #fff;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.offer-pillar-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.offer-pillar-card__index {
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: #94a3b8;
+}
+
+.offer-pillar-card__glyph {
+  margin-top: 0.5rem;
+  font-size: 2rem;
+}
+
+.offer-pillar-card__title {
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.offer-pillar-card__tagline {
+  margin-top: 0.35rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--offer-accent);
+}
+
+.offer-pillar-card__feeling {
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  color: #64748b;
+}
+
+.offer-pillar-card__cta {
+  margin-top: auto;
+  padding-top: 1rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--brand-link);
+}
+
+/* Subsection mosaic postcards */
+.offer-postcard {
+  --offer-accent: #2563eb;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.offer-postcard:hover,
+.offer-postcard:focus-visible {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--offer-accent) 45%, #e2e8f0);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
+}
+
+.offer-postcard__art-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid #eef2f7;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
+
+.offer-postcard--featured .offer-postcard__art-frame {
+  aspect-ratio: 16 / 7;
+}
+
+.offer-postcard__art {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.offer-postcard__body {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+}
+
+.offer-postcard__index {
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #94a3b8;
+}
+
+.offer-postcard__name {
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.offer-postcard__arrow {
+  display: inline-flex;
+  height: 2rem;
+  width: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--offer-accent) 10%, #fff);
+  color: var(--offer-accent);
+  font-weight: 800;
+}
+
+/* L2 chapter + mood rail */
+.offer-chapter-hero--premium {
+  --offer-accent: #2563eb;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--offer-accent);
+  background: #fff;
+}
+
+.offer-chapter-hero__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .offer-chapter-hero__grid {
+    grid-template-columns: 1fr min(360px, 36%);
+  }
+}
+
+.offer-chapter-hero__copy {
+  padding: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .offer-chapter-hero__copy {
+    padding: 2rem 2.5rem;
+  }
+}
+
+.offer-chapter-hero__chip {
+  display: inline-flex;
+  border-radius: 9999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.offer-chapter-hero__chip--solid {
+  background: var(--offer-accent);
+  color: #fff;
+}
+
+.offer-chapter-hero__chip--outline {
+  background: #fff;
+  color: #334155;
+  box-shadow: inset 0 0 0 1px #e2e8f0;
+}
+
+.offer-chapter-hero__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #64748b;
+}
+
+.offer-chapter-hero__title {
+  font-size: clamp(1.5rem, 2.8vw, 2.125rem);
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.offer-chapter-hero__sub {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #475569;
+}
+
+.offer-chapter-hero__back {
+  min-height: 2.5rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  padding: 0 1.1rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.offer-chapter-hero__art {
+  min-height: 12rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (min-width: 1024px) {
+  .offer-chapter-hero__art {
+    min-height: 100%;
+    border-top: 0;
+    border-left: 1px solid #e2e8f0;
+  }
+}
+
+.offer-chapter-hero__art-bg {
+  height: 100%;
+  min-height: 12rem;
+}
+
+.offer-mood-rail--premium {
+  --offer-accent: #2563eb;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+}
+
+.offer-mood-rail__masthead {
+  border-bottom: 1px solid #f1f5f9;
+  border-left: 3px solid var(--offer-accent);
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--offer-accent) 7%, #fff) 0%,
+    #fff 60%
+  );
+  padding: 0.9rem 1.5rem;
+}
+
+.offer-mood-rail__tone {
+  font-size: 0.6875rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--offer-accent);
+}
+
+.offer-mood-rail__headline {
+  margin-top: 0.15rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offer-pillar-card:hover,
+  .offer-postcard:hover {
+    transform: none;
+  }
+}

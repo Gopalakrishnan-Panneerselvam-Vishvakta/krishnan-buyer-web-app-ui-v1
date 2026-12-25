@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-label="Pet supplies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <ellipse cx="200" cy="320" rx="90" ry="35" fill="#fdba74"/>
+  <ellipse cx="200" cy="300" rx="75" ry="28" fill="#fed7aa"/>
+  <path d="M140 290 Q200 250 260 290" fill="#fb923c"/>
+  <ellipse cx="185" cy="270" rx="28" ry="22" fill="#78716c"/>
+  <circle cx="170" cy="255" r="16" fill="#78716c"/>
+  <circle cx="165" cy="252" r="3" fill="#fbbf24"/>
+  <ellipse cx="280" cy="330" rx="28" ry="16" fill="#fff"/>
+  <ellipse cx="280" cy="324" rx="20" ry="10" fill="#fef3c7"/>
+</svg>

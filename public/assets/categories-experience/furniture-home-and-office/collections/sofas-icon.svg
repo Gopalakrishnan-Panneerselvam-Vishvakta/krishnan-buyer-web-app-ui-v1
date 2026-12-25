@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-hidden="true">
+  <rect width="120" height="140" rx="8" fill="#fef3c7" opacity="0.35"/>
+  <path d="M8 38 Q60 8 112 38 V132 H8 Z" fill="#ffffff" stroke="#b45309" stroke-width="2" opacity="0.95"/>
+  <line x1="8" y1="38" x2="8" y2="132" stroke="#92400e" stroke-width="3"/>
+  <line x1="112" y1="38" x2="112" y2="132" stroke="#92400e" stroke-width="3"/>
+  <g id="furniture-premium-vignette" data-furniture-premium-art="v1" data-furniture-feel-good-art-v2="doorway-portal-icon" data-collection="sofas">
+    <g transform="translate(16 52) scale(0.28)">
+      
+    <rect x="20" y="118" width="280" height="14" rx="4" fill="#92400e" opacity="0.12"/>
+    <path d="M40 118V92a12 12 0 0 1 12-12h216a12 12 0 0 1 12 12v26" fill="#fde68a" stroke="#b45309" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M28 118h264v28H28a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8z" fill="#b45309" opacity="0.85"/>
+    <path d="M48 146v18M272 146v18" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <rect x="72" y="98" width="176" height="20" rx="6" fill="#ffffff" opacity="0.35"/>
+    </g>
+  </g>
+  <!-- furniture-feel-good-art-v2 -->
+  <!-- furniture-feel-good-icon-v2 -->
+</svg>

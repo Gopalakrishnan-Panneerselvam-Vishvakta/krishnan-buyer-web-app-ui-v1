@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Personal Care Appliances">
+  
+  <defs>
+    <linearGradient id="icon-personal-care-appliances-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-personal-care-appliances-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-personal-care-appliances-utility)"/>
+  <rect x="16" y="28" width="248" height="104" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-chip-icon" data-collection="personal-care-appliances">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <path d="M96 84h44v56q0 14-14 14h-16q-14 0-14-14z" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M104 84v-14h28v14" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M104 108h28" stroke="#3b82f6" stroke-width="2.6"/>
+    <path d="M118 154v22" stroke="#475569" stroke-width="4"/>
+    <path d="M172 92q34-18 60 6q-8 30-42 26l-8 46" fill="none" stroke="#475569" stroke-width="4"/>
+    <path d="M182 100q22-10 38 4" stroke="#3b82f6" stroke-width="3" fill="none"/>
+    <circle cx="230" cy="170" r="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"/>
+    <rect x="69" y="186" width="190" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-icon-v2 -->
+</svg>

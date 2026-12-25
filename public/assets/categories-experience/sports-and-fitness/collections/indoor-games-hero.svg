@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Indoor Games">
+  
+  <defs>
+    <linearGradient id="hero-indoor-games-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-indoor-games-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-indoor-games-track)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-indoor-games-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#ccfbf1" opacity="0.35"/>
+  <g transform="translate(0 512)">
+    <path d="M0 20h1440" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 40h1440" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-hero" data-collection="indoor-games">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <rect x="84" y="72" width="104" height="104" rx="8" fill="#ffffff"/>
+    <path d="M84 72h26v26H84zM136 72h26v26h-26zM110 98h26v26h-26zM162 98h26v26h-26zM84 124h26v26H84zM136 124h26v26h-26zM110 150h26v26h-26zM162 150h26v26h-26z" fill="#042f2e"/>
+    <circle cx="222" cy="102" r="16" fill="#a3e635"/>
+    <circle cx="248" cy="140" r="16" fill="#fb7185"/>
+    <circle cx="222" cy="102" r="5" fill="#042f2e"/><circle cx="248" cy="140" r="5" fill="#ffffff"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

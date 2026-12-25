@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-hidden="true">
+  
+  <defs>
+    <linearGradient id="spot-living-zone-room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="42%" stop-color="#eaeded"/>
+      <stop offset="100%" stop-color="#e7e5e4" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="spot-living-zone-wash" cx="0.72" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#eaeded" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="spot-living-zone-plank" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#b45309" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#spot-living-zone-room)"/>
+  
+  <g stroke="#b45309" stroke-width="1" opacity="0.04">
+    <path d="M96 0V450"/><path d="M192 0V450"/><path d="M288 0V450"/><path d="M384 0V450"/><path d="M480 0V450"/><path d="M576 0V450"/><path d="M672 0V450"/><path d="M768 0V450"/>
+    <path d="M0 96H800"/><path d="M0 192H800"/><path d="M0 288H800"/><path d="M0 384H800"/>
+  </g>
+  <g id="furniture-premium-vignette" data-furniture-premium-art="v1" data-furniture-feel-good-art-v2="room-band-spotlight" data-collection="living-zone">
+    <g transform="translate(180 72) scale(1.05)">
+      
+    <rect x="20" y="118" width="280" height="14" rx="4" fill="#92400e" opacity="0.12"/>
+    <path d="M40 118V92a12 12 0 0 1 12-12h216a12 12 0 0 1 12 12v26" fill="#fde68a" stroke="#b45309" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M28 118h264v28H28a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8z" fill="#b45309" opacity="0.85"/>
+    <path d="M48 146v18M272 146v18" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <rect x="72" y="98" width="176" height="20" rx="6" fill="#ffffff" opacity="0.35"/>
+    </g>
+  </g>
+  <g transform="translate(0 418)">
+  <path d="M0 8h800" stroke="#92400e" stroke-width="5" opacity="0.35"/>
+  <path d="M0 24h800" stroke="#b45309" stroke-width="4" opacity="0.45"/></g>
+  <!-- furniture-feel-good-art-v2 -->
+</svg>

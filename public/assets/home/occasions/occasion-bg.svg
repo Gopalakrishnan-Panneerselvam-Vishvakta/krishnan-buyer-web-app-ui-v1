@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="45%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <!-- soft blobs -->
+  <circle cx="90" cy="120" r="90" fill="#fde68a" opacity="0.45"/>
+  <circle cx="1120" cy="80" r="110" fill="#fbcfe8" opacity="0.4"/>
+  <circle cx="980" cy="680" r="130" fill="#bfdbfe" opacity="0.4"/>
+  <circle cx="140" cy="700" r="100" fill="#bbf7d0" opacity="0.35"/>
+  <!-- confetti dots -->
+  <circle cx="220" cy="90" r="8" fill="#f43f5e"/>
+  <circle cx="340" cy="160" r="6" fill="#3b82f6"/>
+  <circle cx="480" cy="70" r="7" fill="#22c55e"/>
+  <circle cx="620" cy="140" r="5" fill="#f59e0b"/>
+  <circle cx="760" cy="60" r="8" fill="#a855f7"/>
+  <circle cx="880" cy="150" r="6" fill="#ef4444"/>
+  <circle cx="1020" cy="200" r="7" fill="#0ea5e9"/>
+  <circle cx="180" cy="280" r="5" fill="#eab308"/>
+  <circle cx="300" cy="360" r="7" fill="#ec4899"/>
+  <circle cx="1050" cy="320" r="6" fill="#14b8a6"/>
+  <circle cx="250" cy="520" r="8" fill="#6366f1"/>
+  <circle cx="900" cy="500" r="6" fill="#f97316"/>
+  <circle cx="700" cy="620" r="7" fill="#84cc16"/>
+  <circle cx="520" cy="700" r="5" fill="#d946ef"/>
+  <!-- cartoon stars -->
+  <polygon points="160,200 168,222 192,222 172,236 180,258 160,244 140,258 148,236 128,222 152,222" fill="#fbbf24" opacity="0.85"/>
+  <polygon points="1040,420 1046,436 1064,436 1050,446 1056,462 1040,452 1024,462 1030,446 1016,436 1034,436" fill="#fb7185" opacity="0.8"/>
+  <polygon points="420,560 426,576 444,576 430,586 436,602 420,592 404,602 410,586 396,576 414,576" fill="#60a5fa" opacity="0.8"/>
+  <!-- balloons -->
+  <ellipse cx="1080" cy="260" rx="28" ry="36" fill="#f472b6"/>
+  <path d="M1080 296 Q1088 320 1076 340" stroke="#be185d" stroke-width="3" fill="none"/>
+  <ellipse cx="80" cy="380" rx="24" ry="32" fill="#38bdf8"/>
+  <path d="M80 412 Q72 436 88 460" stroke="#0369a1" stroke-width="3" fill="none"/>
+  <ellipse cx="560" cy="40" rx="22" ry="30" fill="#a3e635"/>
+  <path d="M560 70 Q568 90 552 110" stroke="#4d7c0f" stroke-width="3" fill="none"/>
+  <!-- streamers -->
+  <path d="M40 40 Q120 80 80 140" stroke="#fb923c" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M1160 40 Q1080 90 1120 150" stroke="#818cf8" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M40 760 Q100 700 160 740" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M1160 760 Q1100 700 1040 740" stroke="#f472b6" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

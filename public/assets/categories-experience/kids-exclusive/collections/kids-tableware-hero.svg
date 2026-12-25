@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-hidden="true">
+  
+  <defs>
+    <linearGradient id="hero-kids-tableware-room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eaeded"/>
+      <stop offset="18%" stop-color="#ffedd5"/>
+      <stop offset="45%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="hero-kids-tableware-wash" cx="0.68" cy="0.32" r="0.55">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fffbeb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hero-kids-tableware-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.5" fill="#e8590c" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-kids-tableware-room)"/>
+  <rect width="1440" height="560" fill="url(#hero-kids-tableware-dots)"/>
+  <circle cx="1160" cy="120" r="220" fill="url(#hero-kids-tableware-wash)" opacity="0.65"/>
+  <g transform="translate(0 512)">
+  <path d="M0 28h1440" stroke="#c2410c" stroke-width="4" opacity="0.14"/>
+  <path d="M0 40h1440" stroke="#e8590c" stroke-width="3" opacity="0.28"/></g>
+  <g id="kids-premium-play" data-kids-premium-art="v1" data-kids-feel-good-art-v2="collection-chapter-hero" data-collection="kids-tableware">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#c2410c" opacity="0.12"/>
+    <ellipse cx="120" cy="112" rx="42" ry="12" fill="#ffffff" stroke="#e8590c" stroke-width="2.5"/>
+    <path d="M168 104v28" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+    <rect x="176" y="96" width="36" height="28" rx="8" fill="#bae6fd" stroke="#e8590c" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- kids-feel-good-art-v2 -->
+</svg>

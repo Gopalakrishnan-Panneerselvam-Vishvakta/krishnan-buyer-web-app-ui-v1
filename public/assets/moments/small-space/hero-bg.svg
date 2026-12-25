@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="983.9999999999999" cy="105.6" r="86.39999999999999" fill="#7c3aed" opacity="0.12"/>
+  <circle cx="144" cy="374.40000000000003" r="105.6" fill="#7c3aed" opacity="0.08"/>
+  <!-- Replace this file: small-space L1 hub hero -->
+</svg>

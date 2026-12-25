@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img">
+<rect width="320" height="320" fill="#fff7ed"/>
+<circle cx="160" cy="160" r="118" fill="#fdba74"/>
+<!-- diya / lamp -->
+<ellipse cx="160" cy="195" rx="70" ry="28" fill="#c2410c"/>
+<path d="M100 190 Q160 140 220 190" fill="#ea580c"/>
+<path d="M160 155 Q150 120 160 95 Q170 120 160 155" fill="#fbbf24"/>
+<circle cx="160" cy="100" r="12" fill="#fef08a"/>
+</svg>

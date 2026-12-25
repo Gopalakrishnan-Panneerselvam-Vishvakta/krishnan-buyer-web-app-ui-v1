@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-hidden="true">
+  <rect width="120" height="140" rx="8" fill="#fef3c7" opacity="0.35"/>
+  <path d="M8 38 Q60 8 112 38 V132 H8 Z" fill="#ffffff" stroke="#b45309" stroke-width="2" opacity="0.95"/>
+  <line x1="8" y1="38" x2="8" y2="132" stroke="#92400e" stroke-width="3"/>
+  <line x1="112" y1="38" x2="112" y2="132" stroke="#92400e" stroke-width="3"/>
+  <g id="furniture-premium-vignette" data-furniture-premium-art="v1" data-furniture-feel-good-art-v2="doorway-portal-icon" data-collection="cabinets-and-storage">
+    <g transform="translate(16 52) scale(0.28)">
+      
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#92400e" opacity="0.12"/>
+    <rect x="56" y="52" width="88" height="76" rx="3" fill="#b45309" opacity="0.7"/>
+    <rect x="152" y="52" width="112" height="36" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <rect x="152" y="92" width="112" height="36" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <line x1="72" y1="68" x2="128" y2="68" stroke="#ffffff" stroke-width="2" opacity="0.35"/>
+    <line x1="72" y1="88" x2="128" y2="88" stroke="#ffffff" stroke-width="2" opacity="0.35"/>
+    </g>
+  </g>
+  <!-- furniture-feel-good-art-v2 -->
+  <!-- furniture-feel-good-icon-v2 -->
+</svg>

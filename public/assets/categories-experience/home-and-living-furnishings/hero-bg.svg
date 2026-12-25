@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Home &amp; Living - Furnishings">
+  
+  <defs>
+    <linearGradient id="hero-day" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="46%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f6f1e7"/>
+    </linearGradient>
+    <radialGradient id="hero-sunwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#fef9c3" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#fef9c3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero-wave-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccfbf1"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+    <linearGradient id="hero-wave-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7fdf8"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-day)"/>
+  <circle cx="1180" cy="90" r="210" fill="url(#hero-sunwash)"/>
+  <circle cx="1180" cy="90" r="44" fill="#fde68a" opacity="0.8"/>
+  
+  <path d="M0 442q230.4 -36 489.6 -8t432 -2q259.2 18 518.4 -18V560H0z" fill="url(#hero-wave-b)" opacity="0.9"/>
+  <path d="M0 486q288 -30 604.8 -2t460.8 0q172.79999999999998 10 374.40000000000003 -14V560H0z" fill="url(#hero-wave-a)"/>
+  <path d="M0 524q345.59999999999997 -22 720 0t720 -6V560H0z" fill="#0f766e" opacity="0.16"/>
+  <path d="M0 468q288 -26 633.6 -4" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 8" opacity="0.5"/>
+  
+  <g id="living-premium-linen" data-living-premium-art="v1" data-collection="hub">
+    <g transform="translate(560 260) scale(1.05)" opacity="0.96">
+    <ellipse cx="230" cy="222" rx="220" ry="11" fill="#99f6e4" opacity="0.6"/>
+    <rect x="36" y="58" width="12" height="160" rx="5" fill="#0f766e" opacity="0.9"/>
+    <rect x="36" y="88" width="150" height="8" rx="4" fill="#0f766e"/>
+    <rect x="52" y="60" width="56" height="28" rx="6" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+    <rect x="52" y="96" width="88" height="10" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+    <rect x="52" y="106" width="88" height="10" rx="5" fill="#fff" stroke="#0f766e" stroke-width="1.6"/>
+    <rect x="52" y="116" width="88" height="10" rx="5" fill="#f6f1e7" stroke="#0f766e" stroke-width="1.6"/>
+    <path d="M160 96v70" stroke="#0f766e" stroke-width="2"/>
+    <path d="M148 96h24l-4 34h-16z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+    <rect x="196" y="70" width="120" height="148" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+    <path d="M196 108h120M196 146h120M196 184h120" stroke="#ccfbf1" stroke-width="6"/>
+    <path d="M210 84h92" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="1 6" opacity="0.7"/>
+    <path d="M210 122h92M210 160h92" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="1 7" opacity="0.5"/>
+    <path d="M348 218v-84q0-10 10-10t10 10" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M358 140q-26 4-30 30q24-2 30-30z" fill="#0f766e" opacity="0.85"/>
+    <path d="M358 156q22 2 28 26q-22 0-28-26z" fill="#0d9488" opacity="0.7"/>
+    <path d="M398 120q10-22 26-8q-4 18-26 8z" fill="#99f6e4"/>
+    <ellipse cx="404" cy="196" rx="30" ry="22" fill="#f6f1e7" stroke="#0f766e" stroke-width="2"/>
+    <path d="M382 188q22-12 44 0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 5" opacity="0.7"/></g>
+    <g transform="translate(1080 300) scale(0.7)" opacity="0.85">
+    <ellipse cx="230" cy="222" rx="220" ry="11" fill="#99f6e4" opacity="0.6"/>
+    <rect x="36" y="58" width="12" height="160" rx="5" fill="#0f766e" opacity="0.9"/>
+    <rect x="36" y="88" width="150" height="8" rx="4" fill="#0f766e"/>
+    <rect x="52" y="60" width="56" height="28" rx="6" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+    <rect x="52" y="96" width="88" height="10" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+    <rect x="52" y="106" width="88" height="10" rx="5" fill="#fff" stroke="#0f766e" stroke-width="1.6"/>
+    <rect x="52" y="116" width="88" height="10" rx="5" fill="#f6f1e7" stroke="#0f766e" stroke-width="1.6"/>
+    <path d="M160 96v70" stroke="#0f766e" stroke-width="2"/>
+    <path d="M148 96h24l-4 34h-16z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+    <rect x="196" y="70" width="120" height="148" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+    <path d="M196 108h120M196 146h120M196 184h120" stroke="#ccfbf1" stroke-width="6"/>
+    <path d="M210 84h92" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="1 6" opacity="0.7"/>
+    <path d="M210 122h92M210 160h92" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="1 7" opacity="0.5"/>
+    <path d="M348 218v-84q0-10 10-10t10 10" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M358 140q-26 4-30 30q24-2 30-30z" fill="#0f766e" opacity="0.85"/>
+    <path d="M358 156q22 2 28 26q-22 0-28-26z" fill="#0d9488" opacity="0.7"/>
+    <path d="M398 120q10-22 26-8q-4 18-26 8z" fill="#99f6e4"/>
+    <ellipse cx="404" cy="196" rx="30" ry="22" fill="#f6f1e7" stroke="#0f766e" stroke-width="2"/>
+    <path d="M382 188q22-12 44 0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 5" opacity="0.7"/></g>
+  </g>
+  <!-- living-feel-good-art-v2 -->
+</svg>

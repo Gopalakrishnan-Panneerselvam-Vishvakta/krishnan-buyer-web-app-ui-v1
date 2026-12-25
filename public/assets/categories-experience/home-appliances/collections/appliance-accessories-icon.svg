@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Appliance Accessories">
+  
+  <defs>
+    <linearGradient id="icon-appliance-accessories-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-appliance-accessories-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-appliance-accessories-utility)"/>
+  <rect x="16" y="28" width="248" height="104" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-chip-icon" data-collection="appliance-accessories">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <rect x="80" y="88" width="76" height="76" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <rect x="94" y="104" width="48" height="24" rx="4" fill="#dbeafe"/>
+    <rect x="106" y="112" width="24" height="8" rx="2" fill="#1d4ed8"/>
+    <circle cx="104" cy="146" r="7" fill="#1d4ed8"/><circle cx="132" cy="146" r="7" fill="#94a3b8"/>
+    <path d="M180 96q26-18 52 0v64q-26 18-52 0z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M192 116h28M192 132h28" stroke="#ffffff" stroke-width="4"/>
+    <path d="M236 76l14-12M244 88l16-6" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+    <rect x="66" y="170" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-icon-v2 -->
+</svg>

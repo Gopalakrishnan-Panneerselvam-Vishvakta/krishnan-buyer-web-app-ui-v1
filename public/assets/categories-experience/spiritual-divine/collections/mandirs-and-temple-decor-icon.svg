@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Mandirs &amp; Temple Decor">
+  
+  <defs>
+    <linearGradient id="icon-mandirs-and-temple-decor-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="icon-mandirs-and-temple-decor-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-mandirs-and-temple-decor-dawnsky)"/>
+  <path d="M24 132 L24 52 Q140 8 256 52 L256 132 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+  <path d="M36 124 L36 58 Q140 22 244 58 L244 124 Z" fill="#fffbf5" stroke="#b45309" stroke-width="2.5" opacity="0.92"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="toran-seal-icon" data-spiritual-feel-good-icon="spiritual-feel-good-icon-v2" data-collection="mandirs-and-temple-decor">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <path d="M160 42l44 34h-88z" fill="#c2410c"/>
+    <path d="M160 30v16" stroke="#b45309" stroke-width="4"/>
+    <circle cx="160" cy="30" r="5" fill="#f59e0b"/>
+    <rect x="112" y="76" width="96" height="86" rx="6" fill="#ffedd5" stroke="#b45309" stroke-width="3"/>
+    <path d="M136 162v-44q0-22 24-22t24 22v44" fill="#fffbf5" stroke="#c2410c" stroke-width="3"/>
+    <rect x="100" y="162" width="120" height="14" rx="6" fill="#b45309"/>
+    
+    <ellipse cx="120" cy="100" rx="11.2" ry="4.8999999999999995" fill="#b45309"/>
+    <ellipse cx="120" cy="98.6" rx="7.699999999999999" ry="2.8" fill="#c2410c"/>
+    <path d="M120 97.2q-3.5 -5.6 0 -11.2q3.5 5.6 0 11.2z" fill="#f59e0b"/>
+    <circle cx="120" cy="90.9" r="2.0999999999999996" fill="#fde68a"/>
+    <ellipse cx="200" cy="100" rx="11.2" ry="4.8999999999999995" fill="#b45309"/>
+    <ellipse cx="200" cy="98.6" rx="7.699999999999999" ry="2.8" fill="#c2410c"/>
+    <path d="M200 97.2q-3.5 -5.6 0 -11.2q3.5 5.6 0 11.2z" fill="#f59e0b"/>
+    <circle cx="200" cy="90.9" r="2.0999999999999996" fill="#fde68a"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-icon-v2 -->
+</svg>

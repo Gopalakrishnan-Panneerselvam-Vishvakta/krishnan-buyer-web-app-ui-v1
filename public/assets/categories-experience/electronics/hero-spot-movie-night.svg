@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-label="Movie night setup">
+  
+  <defs>
+    <linearGradient id="spot-movie-night-desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="48%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+    <linearGradient id="spot-movie-night-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="spot-movie-night-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="420" fill="url(#spot-movie-night-desk)"/>
+  <circle cx="288" cy="72" r="96" fill="url(#spot-movie-night-wash)" opacity="0.75"/>
+  <rect x="36" y="28" width="288" height="364" rx="18" fill="#ffffff" stroke="#0284c7" stroke-width="3" opacity="0.95"/>
+  <rect x="52" y="44" width="256" height="332" rx="12" fill="none" stroke="#67e8f9" stroke-width="2.4" opacity="0.65"/>
+  <rect x="64" y="56" width="232" height="308" rx="8" fill="#f0f9ff" stroke="#e0f2fe" stroke-width="2"/>
+  <g id="electronics-premium-pulse" data-electronics-premium-art="v1" data-electronics-feel-good-art-v2="device-bezel-spotlight" data-collection="movie-night">
+    <g transform="translate(72 88) scale(0.82)">
+      
+    <rect x="60" y="46" width="200" height="118" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="3"/>
+    <rect x="70" y="56" width="180" height="98" rx="4" fill="#bae6fd"/>
+    <path d="M138 164v18M182 164v18" stroke="#94a3b8" stroke-width="5"/>
+    <path d="M118 186h84" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="60" cy="46" r="4" fill="#67e8f9"/>
+    <circle cx="260" cy="164" r="4" fill="#0284c7"/>
+    </g>
+  </g>
+  <!-- electronics-feel-good-art-v2 -->
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img">
+<rect width="320" height="320" fill="#f5f3ff"/>
+<circle cx="160" cy="160" r="118" fill="#ddd6fe"/>
+<!-- curtains -->
+<path d="M85 70 Q120 160 85 250" fill="#7c3aed"/>
+<path d="M235 70 Q200 160 235 250" fill="#7c3aed"/>
+<path d="M110 70 Q145 150 110 250" fill="#a78bfa"/>
+<path d="M210 70 Q175 150 210 250" fill="#a78bfa"/>
+<rect x="70" y="65" width="180" height="14" rx="7" fill="#5b21b6"/>
+</svg>

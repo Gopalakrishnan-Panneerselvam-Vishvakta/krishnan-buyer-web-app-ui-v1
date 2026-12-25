@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#ccfbf1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#0d9488" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#0d9488" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#0d9488" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#0d9488" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#0d9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M40 196 L240 196 L240 226 L40 226 Z" fill="#ccfbf1"/>
+    <path d="M52 168 L228 168 L228 196 L52 196 Z"/>
+    <path d="M64 140 L216 140 L216 168 L64 168 Z" fill="#ccfbf1" opacity="0.7"/>
+    <rect x="92" y="76" width="96" height="60" rx="22" fill="#fff"/>
+    <path d="M92 106 Q140 94 188 106" stroke-width="2" opacity="0.5"/>
+    <path d="M286 96 Q302 76 318 96 Q334 116 318 136 Q302 156 286 136 Q270 116 286 96 Z" fill="#ccfbf1"/>
+    <path d="M286 116 L318 116" stroke-width="2" opacity="0.5"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Layers that make a house feel held</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="304" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#0d9488" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="284" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#0d9488">SPACES</text>
+  </g>
+  <!-- sponsored dept banner: home-and-living-furnishings / Spaces -->
+</svg>

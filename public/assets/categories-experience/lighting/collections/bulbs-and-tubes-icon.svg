@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Bulbs &amp; Tubes">
+  
+  <defs>
+    <linearGradient id="icon-bulbs-and-tubes-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="icon-bulbs-and-tubes-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-bulbs-and-tubes-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-bulbs-and-tubes-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M16 88 Q120 16 224 88 V264 H16 Z" fill="url(#icon-bulbs-and-tubes-room)"/>
+  <circle cx="196" cy="52" r="52" fill="url(#icon-bulbs-and-tubes-edge)" opacity="0.8"/>
+  
+    <circle cx="196" cy="52" r="32" fill="url(#icon-bulbs-and-tubes-pool)"/>
+    <circle cx="196" cy="52" r="10" fill="#fbbf24"/>
+    <circle cx="196" cy="52" r="4.2" fill="#ffffff"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="lantern-arch-icon" data-collection="bulbs-and-tubes">
+    <g transform="translate(18 36) scale(0.58)">
+      
+    <circle cx="118" cy="102" r="34" fill="none" stroke="#fbbf24" stroke-width="3"/>
+    
+    <circle cx="118" cy="102" r="40.8" fill="url(#icon-bulbs-and-tubes-pool)"/>
+    <circle cx="118" cy="102" r="12" fill="#fbbf24"/>
+    <circle cx="118" cy="102" r="5.4" fill="#ffffff"/>
+    <path d="M106 136h24v18h-24z" fill="#94a3b8"/>
+    <path d="M106 142h24M106 148h24" stroke="#fffbeb" stroke-width="2"/>
+    <rect x="180" y="58" width="16" height="120" rx="8" fill="#fffdf7" stroke="#fde68a" stroke-width="2.6"/>
+    <rect x="184" y="66" width="8" height="104" rx="4" fill="#fbbf24" opacity="0.85"/>
+    <rect x="222" y="58" width="16" height="120" rx="8" fill="#fffdf7" stroke="#fde68a" stroke-width="2.6"/>
+    <rect x="226" y="66" width="8" height="104" rx="4" fill="#fde68a" opacity="0.65"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-icon-v2 -->
+</svg>

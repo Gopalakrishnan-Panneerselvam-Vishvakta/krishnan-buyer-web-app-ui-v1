@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Sports Accessories">
+  
+  <defs>
+    <linearGradient id="icon-sports-accessories-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-sports-accessories-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-sports-accessories-track)"/>
+  <rect x="16" y="28" width="248" height="104" rx="52" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="lane-capsule-icon" data-collection="sports-accessories">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <rect x="80" y="84" width="44" height="96" rx="10" fill="#ffffff"/>
+    <rect x="90" y="72" width="24" height="18" rx="5" fill="#a3e635"/>
+    <path d="M88 112h28M88 128h28" stroke="#0d9488" stroke-width="3"/>
+    <path d="M150 100h72q14 0 14 14v52q0 14-14 14h-72q-14 0-14-14v-52q0-14 14-14z" fill="#042f2e"/>
+    <path d="M162 100v-12q0-10 12-10h24q12 0 12 10v12" fill="none" stroke="#a3e635" stroke-width="5"/>
+    <path d="M150 132h86" stroke="#a3e635" stroke-width="4"/>
+    <circle cx="252" cy="88" r="14" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <path d="M252 80v8l6 4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+  <!-- sports-feel-good-icon-v2 -->
+</svg>

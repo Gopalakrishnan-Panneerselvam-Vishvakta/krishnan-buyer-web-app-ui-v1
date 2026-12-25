@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fee2e2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#dc2626" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#dc2626" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#dc2626" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#dc2626" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="98" cy="140" r="52"/>
+    <circle cx="98" cy="140" r="34" fill="#fee2e2" stroke-width="2.5"/>
+    <path d="M150 140 L212 140" stroke-width="7"/>
+    <path d="M74 66 Q82 54 74 42 M100 66 Q108 54 100 42 M126 66 Q134 54 126 42" stroke-width="2.5" opacity="0.6"/>
+    <ellipse cx="296" cy="176" rx="56" ry="14"/>
+    <path d="M252 188 L252 216 M340 188 L340 216" stroke-width="2.5"/>
+    <ellipse cx="296" cy="170" rx="34" ry="9" fill="#fee2e2"/>
+    <path d="M20 232 L352 232" opacity="0.4"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Everyday meals, beautifully made</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="324" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#dc2626" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="304" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#dc2626">PRESTIGE</text>
+  </g>
+  <!-- sponsored dept banner: kitchen-and-dining / Prestige -->
+</svg>

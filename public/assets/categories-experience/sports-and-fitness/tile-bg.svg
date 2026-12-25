@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Sports and Fitness collections">
+  
+  <defs>
+    <linearGradient id="hub-tile-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hub-tile-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#hub-tile-track)"/>
+  <circle cx="640" cy="96" r="180" fill="url(#hub-tile-wash)" opacity="0.6"/>
+  <g transform="translate(0 444)">
+    <path d="M0 8h800" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 28h800" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="hub-tile" data-collection="hub-tile">
+    <g transform="translate(120 88) scale(0.92)">
+    <path d="M0 236h520M0 258h520M0 280h520" stroke="#0d9488" stroke-width="3" stroke-dasharray="30 20" opacity="0.35"/>
+    <path d="M0 292h520" stroke="#a3e635" stroke-width="8" opacity="0.85"/>
+    <circle cx="110" cy="120" r="52" fill="none" stroke="#0f766e" stroke-width="8"/>
+    <path d="M110 68v104M58 120h104" stroke="#0d9488" stroke-width="4" opacity="0.55"/>
+    <path d="M210 180h72M218 180v-44h56v44" fill="none" stroke="#a3e635" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="382" cy="112" rx="30" ry="40" fill="none" stroke="#0f766e" stroke-width="7" transform="rotate(18 382 112)"/>
+    <path d="M366 148l-18 40" stroke="#0f766e" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="448" cy="76" r="12" fill="#fb7185"/>
+    <path d="M440 88l-14 22" stroke="#d9f99d" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="470" cy="188" r="26" fill="#ccfbf1" stroke="#0d9488" stroke-width="4"/>
+    <path d="M470 168l10 8l-4 12h-12l-4-12z" fill="#134e4a"/></g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+  <!-- sports-feel-good-tile-v2 -->
+</svg>

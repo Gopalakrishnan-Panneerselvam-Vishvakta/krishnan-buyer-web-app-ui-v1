@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Festive &amp; Ritual Essentials">
+  
+  <defs>
+    <linearGradient id="icon-festive-and-ritual-essentials-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="icon-festive-and-ritual-essentials-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-festive-and-ritual-essentials-dawnsky)"/>
+  <path d="M24 132 L24 52 Q140 8 256 52 L256 132 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+  <path d="M36 124 L36 58 Q140 22 244 58 L244 124 Z" fill="#fffbf5" stroke="#b45309" stroke-width="2.5" opacity="0.92"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="toran-seal-icon" data-spiritual-feel-good-icon="spiritual-feel-good-icon-v2" data-collection="festive-and-ritual-essentials">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <path d="M120 96q40-26 80 0l-8 12q-32-18-64 0z" fill="#f59e0b"/>
+    <path d="M126 108l8 14M146 100l6 16M166 100l-2 16M186 108l-8 14" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M134 176v-30q0-18 26-18t26 18v30" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+    <path d="M144 142q16 10 32 0" stroke="#b45309" stroke-width="2.6" fill="none"/>
+    <circle cx="160" cy="120" r="7" fill="#c2410c"/>
+    <path d="M150 176h20" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    
+    <ellipse cx="96" cy="170" rx="14.4" ry="6.3" fill="#b45309"/>
+    <ellipse cx="96" cy="168.2" rx="9.9" ry="3.6" fill="#c2410c"/>
+    <path d="M96 166.4q-4.5 -7.2 0 -14.4q4.5 7.2 0 14.4z" fill="#f59e0b"/>
+    <circle cx="96" cy="158.3" r="2.7" fill="#fde68a"/>
+    <ellipse cx="224" cy="170" rx="14.4" ry="6.3" fill="#b45309"/>
+    <ellipse cx="224" cy="168.2" rx="9.9" ry="3.6" fill="#c2410c"/>
+    <path d="M224 166.4q-4.5 -7.2 0 -14.4q4.5 7.2 0 14.4z" fill="#f59e0b"/>
+    <circle cx="224" cy="158.3" r="2.7" fill="#fde68a"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-icon-v2 -->
+</svg>

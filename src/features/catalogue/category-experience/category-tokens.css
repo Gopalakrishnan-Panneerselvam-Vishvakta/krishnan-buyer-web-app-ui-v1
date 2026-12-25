@@ -1,0 +1,185 @@
+.categoryExperience {
+  --ce-section-gap: 2.5rem;
+  --ce-card-radius: 0.75rem;
+  --ce-card-ratio: 4 / 3;
+  --ce-chip-radius: 9999px;
+  --ce-hero-min-height: 12rem;
+  --ce-hero-min-height-md: 16rem;
+  --ce-eyebrow-size: 0.6875rem;
+  --ce-heading-size: 1.875rem;
+  --ce-subheading-size: 0.875rem;
+  --ce-mosaic-gap: 0.875rem;
+  --ce-directory-gap: 0.625rem;
+  --ce-card-overlay: linear-gradient(to top, rgb(2 6 23 / 0.78), rgb(15 23 42 / 0.15), transparent);
+  --ce-footer-gap: 2.5rem;
+  --ce-footer-section-gap: 1.75rem;
+  --ce-footer-surface: #f8fafc;
+  --ce-footer-prose-max: 42rem;
+}
+
+/* Width and gutters come from .page-shell — no extra clamp, matching the home page. */
+.categoryExperience.category-index {
+  /* Overridable per campaign via the merchandising theme (inline style). */
+  --index-accent: var(--brand-blue);
+}
+
+.ce-directory-tile {
+  transition-property: transform, box-shadow, border-color;
+  transition-duration: 200ms;
+  transition-timing-function: ease;
+}
+
+.ce-mosaic article {
+  transition-property: transform, box-shadow;
+  transition-duration: 200ms;
+  transition-timing-function: ease;
+}
+
+@media (min-width: 640px) {
+  .categoryExperience {
+    --ce-section-gap: 3rem;
+    --ce-footer-gap: 3rem;
+    --ce-hero-min-height: var(--ce-hero-min-height-md);
+    --ce-heading-size: 2.25rem;
+    --ce-mosaic-gap: 1rem;
+    --ce-directory-gap: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .categoryExperience.category-index * {
+    scroll-behavior: auto;
+  }
+
+  .ce-directory-tile,
+  .ce-mosaic article {
+    transition: none;
+  }
+}
+
+/* —— Section lead accent rule (matches Find Your Moments language) —— */
+.ce-section-lead::after {
+  content: '';
+  display: block;
+  margin-top: 0.85rem;
+  height: 3px;
+  width: 3rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--brand-blue), var(--brand-accent));
+  opacity: 0.85;
+}
+
+/*
+ * Category PLP horizontal inset (stacked on .page-shell gutters):
+ * default search uses 1in; category was 0.5in; now 0.25in each side.
+ */
+.categoryExperience .search-results {
+  padding-inline: 0.25in;
+}
+
+.page-shell:has(.categoryExperience .search-results) {
+  padding-inline: calc(var(--page-gutter) * 0.5);
+}
+
+@media (min-width: 640px) {
+  .page-shell:has(.categoryExperience .search-results) {
+    padding-inline: calc(var(--page-gutter-md) * 0.5);
+  }
+}
+
+@media (min-width: 1280px) {
+  .page-shell:has(.categoryExperience .search-results) {
+    padding-inline: calc(var(--page-gutter-lg) * 0.5);
+  }
+}
+
+/* —— PLP merchandising footer (aligned with search-results filter + grid row) —— */
+.category-merch-footer-band {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 2.5rem;
+  padding: 2rem 0.25cm 0.5cm;
+  border-top: 1px solid rgb(226 232 240 / 0.9);
+  scroll-margin-top: 5rem;
+}
+
+/** Same width as `.search-results__layout` — left edge at filter, right at grid. */
+.search-results > .category-merch-footer-band--search-aligned {
+  margin-top: 0;
+  padding-inline: 0;
+  padding-top: 2rem;
+  padding-bottom: 0.5cm;
+}
+
+@media (max-width: 639px) {
+  .category-merch-footer-band {
+    padding-inline: 0.25cm;
+    padding-bottom: 0.5cm;
+  }
+
+  .search-results > .category-merch-footer-band--search-aligned {
+    padding-inline: 0;
+  }
+}
+
+.category-merch-footer {
+  max-width: none;
+}
+
+.category-merch-footer__inner {
+  max-width: none;
+}
+
+.category-section-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ce-section-gap);
+}
+
+.category-section-stack--plp-footer {
+  gap: var(--ce-footer-section-gap);
+}
+
+.category-section-panel {
+  background: var(--ce-footer-surface);
+  border: 1px solid rgb(226 232 240 / 0.9);
+  border-radius: var(--ce-card-radius);
+  padding: 1.25rem 1.25rem 1.35rem;
+}
+
+@media (min-width: 640px) {
+  .category-section-panel {
+    padding: 1.5rem 1.625rem 1.6rem;
+  }
+}
+
+.category-section-prose {
+  max-width: var(--ce-footer-prose-max);
+}
+
+.category-section-header--footer .ce-section-lead::after {
+  margin-top: 0.65rem;
+  height: 2px;
+  width: 2.25rem;
+}
+
+.category-related-rail {
+  scrollbar-width: thin;
+}
+
+.category-about-disclosure[open] .category-section-prose {
+  margin-top: 0.75rem;
+}
+
+/* Phase 4: shared focus ring (PLP footer accordions / disclosures) */
+.category-interactive-focus:focus-visible {
+  outline: none;
+  border-radius: 0.25rem;
+  box-shadow:
+    0 0 0 2px var(--ce-footer-surface, #fff),
+    0 0 0 4px var(--brand-blue);
+}
+
+.category-section-anchor {
+  scroll-margin-top: 5rem;
+}

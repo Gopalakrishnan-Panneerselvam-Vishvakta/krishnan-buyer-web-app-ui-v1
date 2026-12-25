@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Dishwashers">
+  
+  <defs>
+    <linearGradient id="icon-dishwashers-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-dishwashers-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-dishwashers-utility)"/>
+  <rect x="16" y="28" width="248" height="104" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-chip-icon" data-collection="dishwashers">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <rect x="96" y="60" width="128" height="120" rx="10" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M96 92h128" stroke="#475569" stroke-width="3"/>
+    <path d="M108 76h44" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="204" cy="76" r="6" fill="#3b82f6"/>
+    <circle cx="136" cy="132" r="20" fill="none" stroke="#dbeafe" stroke-width="5"/>
+    <circle cx="184" cy="132" r="14" fill="none" stroke="#dbeafe" stroke-width="5"/>
+    <path d="M120 164h80" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="4 7"/>
+    <rect x="60" y="184" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-icon-v2 -->
+</svg>

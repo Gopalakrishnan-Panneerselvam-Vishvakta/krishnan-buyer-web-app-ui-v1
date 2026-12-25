@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Teaware &amp; Drinkware">
+  
+  <defs>
+    <linearGradient id="icon-teaware-and-drinkware-board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4227"/>
+      <stop offset="60%" stop-color="#14351f"/>
+      <stop offset="100%" stop-color="#0f2917"/>
+    </linearGradient>
+    <linearGradient id="icon-teaware-and-drinkware-fresh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="55%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#ecfccb"/>
+    </linearGradient>
+    <radialGradient id="icon-teaware-and-drinkware-chalkwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#bbf7d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#icon-teaware-and-drinkware-fresh)" rx="52"/>
+  <circle cx="196" cy="44" r="56" fill="url(#icon-teaware-and-drinkware-chalkwash)"/>
+  <circle cx="196" cy="44" r="12" fill="#facc15" opacity="0.75"/>
+  
+  <g id="kitchen-premium-market" data-kitchen-premium-art="v1" data-collection="teaware-and-drinkware">
+    <g transform="translate(20 32) scale(0.58)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#bbf7d0" opacity="0.5"/>
+    <path d="M92 110h64v34a20 20 0 0 1-20 20h-24a20 20 0 0 1-20-20z" fill="#fff" stroke="#15803d" stroke-width="2"/>
+    <path d="M156 118h14a12 12 0 0 1 0 24h-14" fill="none" stroke="#15803d" stroke-width="2"/>
+    <path d="M108 96q4-10 0-16M128 92q4-10 0-16" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.7"/>
+    <path d="M196 164v-44q0-24 24-24t24 24v10" fill="none" stroke="#14351f" stroke-width="3"/>
+    <path d="M196 120h56l-6 44h-44z" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+    <circle cx="224" cy="96" r="5" fill="#facc15"/>
+    </g>
+  </g>
+  <!-- kitchen-feel-good-art-v2 -->
+</svg>

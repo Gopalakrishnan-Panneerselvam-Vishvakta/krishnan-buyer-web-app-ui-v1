@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-label="Rally ready">
+  
+  <defs>
+    <linearGradient id="spot-rally-ready-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="spot-rally-ready-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="420" fill="url(#spot-rally-ready-track)"/>
+  <circle cx="288" cy="72" r="96" fill="url(#spot-rally-ready-wash)" opacity="0.7"/>
+  <path d="M180 28 L312 78 L336 210 L180 392 L24 210 L48 78 Z" fill="#0f766e" opacity="0.12"/>
+  <path d="M180 40 L296 84 L316 204 L180 368 L44 204 L64 84 Z" fill="#ccfbf1" stroke="#0d9488" stroke-width="4"/>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="play-spotlight-shield" data-collection="rally-ready">
+    <g transform="translate(72 96) scale(0.92)">
+      
+    <ellipse cx="118" cy="92" rx="34" ry="44" fill="none" stroke="#ffffff" stroke-width="7"/>
+    <path d="M104 76v32M118 72v40M132 76v32M96 92h44" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+    <path d="M118 136v42" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="206" cy="102" rx="28" ry="38" fill="none" stroke="#a3e635" stroke-width="6" transform="rotate(24 206 102)"/>
+    <path d="M190 138l-16 34" stroke="#a3e635" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="244" cy="66" r="10" fill="#fb7185"/>
+    <path d="M238 76l-10 16" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

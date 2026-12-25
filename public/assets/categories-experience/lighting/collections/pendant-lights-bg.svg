@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Pendant Lights">
+  
+  <defs>
+    <linearGradient id="tile-pendant-lights-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="tile-pendant-lights-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tile-pendant-lights-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tile-pendant-lights-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-pendant-lights-room)"/>
+  <circle cx="660" cy="70" r="120" fill="url(#tile-pendant-lights-edge)" opacity="0.75"/>
+  <ellipse cx="400" cy="436" rx="320" ry="52" fill="url(#tile-pendant-lights-floorpool)"/>
+  
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="collection-vignette" data-collection="pendant-lights">
+    <g transform="translate(190 120) scale(1.1)">
+      
+    <path d="M100 12v58M160 12v82M220 12v58" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M78 70h44l-8 26h-28zM198 70h44l-8 26h-28z" fill="#fffdf7" stroke="#78716c" stroke-width="3"/>
+    <path d="M136 94h48l-9 30h-30z" fill="#fffdf7" stroke="#fbbf24" stroke-width="3"/>
+    
+    <circle cx="100" cy="108" r="27.2" fill="url(#tile-pendant-lights-pool)"/>
+    <circle cx="100" cy="108" r="8" fill="#fbbf24"/>
+    <circle cx="100" cy="108" r="3.6" fill="#ffffff"/>
+    <circle cx="160" cy="138" r="30.599999999999998" fill="url(#tile-pendant-lights-pool)"/>
+    <circle cx="160" cy="138" r="9" fill="#fbbf24"/>
+    <circle cx="160" cy="138" r="4.05" fill="#ffffff"/>
+    <circle cx="220" cy="108" r="27.2" fill="url(#tile-pendant-lights-pool)"/>
+    <circle cx="220" cy="108" r="8" fill="#fbbf24"/>
+    <circle cx="220" cy="108" r="3.6" fill="#ffffff"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#fbbf24" opacity="0.85"/>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-tile-v2 -->
+</svg>

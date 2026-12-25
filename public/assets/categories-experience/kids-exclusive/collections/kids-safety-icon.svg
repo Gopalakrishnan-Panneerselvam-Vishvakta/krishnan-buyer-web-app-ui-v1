@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-hidden="true">
+  <rect width="120" height="140" rx="8" fill="#ffedd5" opacity="0.25"/>
+  <path d="M16 28 Q60 10 104 28 V92 Q60 110 16 92 Z" fill="#ffffff" stroke="#e8590c" stroke-width="2" opacity="0.96"/>
+  <path d="M48 92 L60 112 L72 92 Z" fill="#ffffff" stroke="#e8590c" stroke-width="2" stroke-linejoin="round"/>
+  <g id="kids-premium-play" data-kids-premium-art="v1" data-kids-feel-good-art-v2="speech-bubble-icon" data-collection="kids-safety">
+    <g transform="translate(16 36) scale(0.28)">
+      
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#c2410c" opacity="0.12"/>
+    <rect x="88" y="80" width="96" height="48" rx="4" fill="none" stroke="#e8590c" stroke-width="3"/>
+    <path d="M104 80v48M120 80v48M136 80v48M152 80v48M168 80v48" stroke="#e8590c" stroke-width="2" opacity="0.65"/>
+    </g>
+  </g>
+  <!-- kids-feel-good-art-v2 -->
+  <!-- kids-feel-good-icon-v2 -->
+</svg>

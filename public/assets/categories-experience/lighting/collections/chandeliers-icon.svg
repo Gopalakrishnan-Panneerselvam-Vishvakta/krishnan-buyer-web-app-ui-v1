@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Chandeliers">
+  
+  <defs>
+    <linearGradient id="icon-chandeliers-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="icon-chandeliers-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-chandeliers-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-chandeliers-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M16 88 Q120 16 224 88 V264 H16 Z" fill="url(#icon-chandeliers-room)"/>
+  <circle cx="196" cy="52" r="52" fill="url(#icon-chandeliers-edge)" opacity="0.8"/>
+  
+    <circle cx="196" cy="52" r="32" fill="url(#icon-chandeliers-pool)"/>
+    <circle cx="196" cy="52" r="10" fill="#fbbf24"/>
+    <circle cx="196" cy="52" r="4.2" fill="#ffffff"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="lantern-arch-icon" data-collection="chandeliers">
+    <g transform="translate(18 36) scale(0.58)">
+      
+    <path d="M160 20v34" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M160 54q-64 8-76 52M160 54q64 8 76 52M160 54q-28 12-30 54M160 54q28 12 30 54" fill="none" stroke="#78716c" stroke-width="4" stroke-linecap="round"/>
+    
+    <circle cx="84" cy="112" r="30.599999999999998" fill="url(#icon-chandeliers-pool)"/>
+    <circle cx="84" cy="112" r="9" fill="#fbbf24"/>
+    <circle cx="84" cy="112" r="4.05" fill="#ffffff"/>
+    <circle cx="130" cy="114" r="30.599999999999998" fill="url(#icon-chandeliers-pool)"/>
+    <circle cx="130" cy="114" r="9" fill="#fbbf24"/>
+    <circle cx="130" cy="114" r="4.05" fill="#ffffff"/>
+    <circle cx="190" cy="114" r="30.599999999999998" fill="url(#icon-chandeliers-pool)"/>
+    <circle cx="190" cy="114" r="9" fill="#fbbf24"/>
+    <circle cx="190" cy="114" r="4.05" fill="#ffffff"/>
+    <circle cx="236" cy="112" r="30.599999999999998" fill="url(#icon-chandeliers-pool)"/>
+    <circle cx="236" cy="112" r="9" fill="#fbbf24"/>
+    <circle cx="236" cy="112" r="4.05" fill="#ffffff"/>
+    <circle cx="160" cy="58" r="7" fill="#78716c"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-icon-v2 -->
+</svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Chandeliers">
+  
+  <defs>
+    <linearGradient id="tile-chandeliers-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="tile-chandeliers-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tile-chandeliers-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tile-chandeliers-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-chandeliers-room)"/>
+  <circle cx="660" cy="70" r="120" fill="url(#tile-chandeliers-edge)" opacity="0.75"/>
+  <ellipse cx="400" cy="436" rx="320" ry="52" fill="url(#tile-chandeliers-floorpool)"/>
+  
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="collection-vignette" data-collection="chandeliers">
+    <g transform="translate(190 120) scale(1.1)">
+      
+    <path d="M160 20v34" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M160 54q-64 8-76 52M160 54q64 8 76 52M160 54q-28 12-30 54M160 54q28 12 30 54" fill="none" stroke="#78716c" stroke-width="4" stroke-linecap="round"/>
+    
+    <circle cx="84" cy="112" r="30.599999999999998" fill="url(#tile-chandeliers-pool)"/>
+    <circle cx="84" cy="112" r="9" fill="#fbbf24"/>
+    <circle cx="84" cy="112" r="4.05" fill="#ffffff"/>
+    <circle cx="130" cy="114" r="30.599999999999998" fill="url(#tile-chandeliers-pool)"/>
+    <circle cx="130" cy="114" r="9" fill="#fbbf24"/>
+    <circle cx="130" cy="114" r="4.05" fill="#ffffff"/>
+    <circle cx="190" cy="114" r="30.599999999999998" fill="url(#tile-chandeliers-pool)"/>
+    <circle cx="190" cy="114" r="9" fill="#fbbf24"/>
+    <circle cx="190" cy="114" r="4.05" fill="#ffffff"/>
+    <circle cx="236" cy="112" r="30.599999999999998" fill="url(#tile-chandeliers-pool)"/>
+    <circle cx="236" cy="112" r="9" fill="#fbbf24"/>
+    <circle cx="236" cy="112" r="4.05" fill="#ffffff"/>
+    <circle cx="160" cy="58" r="7" fill="#78716c"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#fbbf24" opacity="0.85"/>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-tile-v2 -->
+</svg>

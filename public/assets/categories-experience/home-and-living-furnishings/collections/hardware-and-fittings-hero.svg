@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Hardware &amp; Fittings">
+  
+  <defs>
+    <linearGradient id="hero-day" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="46%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f6f1e7"/>
+    </linearGradient>
+    <radialGradient id="hero-sunwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#fef9c3" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#fef9c3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero-wave-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccfbf1"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+    <linearGradient id="hero-wave-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7fdf8"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-day)"/>
+  <circle cx="1180" cy="90" r="210" fill="url(#hero-sunwash)"/>
+  <circle cx="1180" cy="90" r="44" fill="#fde68a" opacity="0.8"/>
+  
+  <path d="M0 442q230.4 -36 489.6 -8t432 -2q259.2 18 518.4 -18V560H0z" fill="url(#hero-wave-b)" opacity="0.9"/>
+  <path d="M0 486q288 -30 604.8 -2t460.8 0q172.79999999999998 10 374.40000000000003 -14V560H0z" fill="url(#hero-wave-a)"/>
+  <path d="M0 524q345.59999999999997 -22 720 0t720 -6V560H0z" fill="#0f766e" opacity="0.16"/>
+  <path d="M0 468q288 -26 633.6 -4" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 8" opacity="0.5"/>
+  
+  <g id="living-premium-linen" data-living-premium-art="v1" data-collection="hardware-and-fittings">
+    <g transform="translate(780 130) scale(1.35)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#99f6e4" opacity="0.5"/>
+    <rect x="76" y="88" width="168" height="10" rx="5" fill="#0f766e"/>
+    <path d="M100 98v22q0 8 8 8t8-8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M150 98v18q0 8 8 8t8-8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M200 98v22q0 8 8 8t8-8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="120" cy="148" r="12" fill="none" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="120" cy="148" r="4" fill="#0f766e"/>
+    <rect x="152" y="140" width="56" height="14" rx="7" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <circle cx="226" cy="148" r="9" fill="#f6f1e7" stroke="#0f766e" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- living-feel-good-art-v2 -->
+</svg>

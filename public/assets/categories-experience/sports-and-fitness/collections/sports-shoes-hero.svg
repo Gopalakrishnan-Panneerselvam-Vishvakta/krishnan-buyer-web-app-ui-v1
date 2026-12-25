@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Sports Shoes">
+  
+  <defs>
+    <linearGradient id="hero-sports-shoes-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-sports-shoes-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-sports-shoes-track)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-sports-shoes-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#ccfbf1" opacity="0.35"/>
+  <g transform="translate(0 512)">
+    <path d="M0 20h1440" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 40h1440" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-hero" data-collection="sports-shoes">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <path d="M74 148q52-10 84-38q10 22 44 26l56 8q10 2 10 12v10H74z" fill="#ffffff"/>
+    <path d="M74 166h194v-10" fill="none" stroke="#042f2e" stroke-width="5"/>
+    <path d="M130 124l10 12M150 112l10 12M170 102l10 12" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+    <path d="M74 148q52-10 84-38" fill="none" stroke="#a3e635" stroke-width="5"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

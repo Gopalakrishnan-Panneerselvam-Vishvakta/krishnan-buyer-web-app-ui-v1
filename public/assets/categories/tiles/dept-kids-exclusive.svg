@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#d1fae5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#059669" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#059669" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#059669" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#059669" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <rect x="24" y="140" width="66" height="66" rx="10" fill="#d1fae5"/>
+    <path d="M57 162 L57 186 M45 174 L69 174" stroke-width="2.5"/>
+    <rect x="112" y="104" width="120" height="72" rx="10"/>
+    <rect x="124" y="116" width="96" height="48" rx="6" fill="#d1fae5"/>
+    <path d="M172 176 L172 200 M140 200 L204 200" stroke-width="2.5"/>
+    <circle cx="296" cy="150" r="30"/>
+    <path d="M282 140 Q296 152 310 140 M282 162 Q296 150 310 162" stroke-width="2" opacity="0.6"/>
+    <path d="M16 224 L340 224" opacity="0.4"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Little worlds, thoughtfully made</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="304" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#059669" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="284" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#059669">LUVLAP</text>
+  </g>
+  <!-- sponsored dept banner: kids-exclusive / LuvLap -->
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Spiritual Jewellery">
+  
+  <defs>
+    <linearGradient id="tile-spiritual-jewellery-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="tile-spiritual-jewellery-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-spiritual-jewellery-dawnsky)"/>
+  <ellipse cx="400" cy="180" rx="330" ry="190" fill="url(#tile-spiritual-jewellery-halo)"/>
+  <path d="M220 440V220a180 180 0 0 1 360 0V440" fill="none" stroke="#b45309" stroke-width="5"/>
+  
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="collection-chapter-tile" data-collection="spiritual-jewellery">
+    <g transform="translate(180 110) scale(1.35)">
+      
+    <circle cx="160" cy="110" r="52" fill="none" stroke="#b45309" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+    <circle cx="160" cy="166" r="14" fill="#9a3412"/>
+    <path d="M154 160q6 6 12 0M154 170q6 6 12 0" stroke="#fde68a" stroke-width="2" fill="none"/>
+    <path d="M104 70q-14 12-8 28M216 70q14 12 8 28" stroke="#f59e0b" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="236" cy="140" r="12" fill="#ffedd5" stroke="#c2410c" stroke-width="2.6"/>
+    <path d="M236 128v-10" stroke="#b45309" stroke-width="2.6"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#c2410c" opacity="0.8"/>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-tile-v2 -->
+</svg>

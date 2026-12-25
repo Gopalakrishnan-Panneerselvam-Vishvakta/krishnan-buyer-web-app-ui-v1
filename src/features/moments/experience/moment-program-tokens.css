@@ -1,0 +1,762 @@
+/**
+ * Find Your Moments — program hub (/moments) premium tile system (P0+).
+ * Tailwind handles grid spans; these classes handle atmosphere + motion.
+ */
+
+.moment-themes-bento {
+  --moment-bento-gap: 1.25rem;
+}
+
+.moment-theme-tile {
+  --moment-accent: #2563eb;
+  --moment-accent-soft: #dbeafe;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.06),
+    0 4px 16px rgba(15, 23, 42, 0.04);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.moment-theme-tile::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
+}
+
+.moment-theme-tile:hover,
+.moment-theme-tile:focus-within {
+  transform: translateY(-2px);
+  box-shadow:
+    0 4px 12px rgba(15, 23, 42, 0.08),
+    0 12px 32px rgba(15, 23, 42, 0.08),
+    0 0 0 1px color-mix(in srgb, var(--moment-accent) 28%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-theme-tile:hover,
+  .moment-theme-tile:focus-within {
+    transform: none;
+  }
+}
+
+.moment-theme-tile--featured {
+  border-radius: 1.25rem;
+}
+
+.moment-theme-tile--spotlight .moment-theme-tile__header-bg {
+  min-height: 11rem;
+  display: flex;
+  align-items: center;
+}
+
+.moment-theme-tile__more-link {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--brand-link);
+}
+
+.moment-theme-tile__more-link:hover {
+  text-decoration: underline;
+}
+
+.moment-theme-tile__view-all-mobile {
+  margin-top: 0.75rem;
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--brand-link);
+}
+
+@media (min-width: 640px) {
+  .moment-theme-tile__view-all-mobile {
+    display: none;
+  }
+}
+
+.moment-theme-tile__cta-row {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.moment-theme-tile__cta-primary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 0.75rem;
+  background: var(--brand-blue);
+  padding: 0 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #fff;
+  transition: background 180ms ease;
+}
+
+.moment-theme-tile__cta-primary:hover {
+  background: var(--brand-blue-dark);
+}
+
+.moment-theme-tile__cta-ghost {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand-link);
+}
+
+.moment-theme-tile__cta-ghost:hover {
+  text-decoration: underline;
+}
+
+.moment-chapter-mini__art {
+  background-size: cover;
+  background-position: center;
+}
+
+.moment-chapter-mini--hidden-mobile {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .moment-chapter-mini--hidden-mobile {
+    display: block;
+  }
+}
+
+.moment-themes-bento__lead {
+  max-width: 42rem;
+}
+
+.moment-themes-bento__lead::after {
+  content: '';
+  display: block;
+  margin-top: 1.25rem;
+  height: 3px;
+  width: 3rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--brand-blue), var(--brand-accent));
+  opacity: 0.85;
+}
+
+.moment-theme-tile__atmosphere {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.moment-theme-tile__ambient {
+  pointer-events: none;
+  position: absolute;
+  z-index: 0;
+  width: 12rem;
+  height: 12rem;
+  border-radius: 9999px;
+  opacity: 0.45;
+  filter: blur(48px);
+  background: var(--moment-accent-soft);
+}
+
+.moment-theme-tile__ambient--tr {
+  top: -3rem;
+  right: -2rem;
+}
+
+.moment-theme-tile__ambient--bl {
+  bottom: -4rem;
+  left: -2rem;
+  opacity: 0.35;
+}
+
+.moment-theme-tile__texture {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.5;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.moment-theme-tile__header-bg {
+  position: relative;
+  z-index: 2;
+  min-height: 7.5rem;
+  background-size: cover;
+  background-position: center right;
+}
+
+.moment-theme-tile__index {
+  margin-bottom: 0.2rem;
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: #94a3b8;
+  font-variant-numeric: tabular-nums;
+}
+
+.moment-theme-tile__body {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .moment-theme-tile__body {
+    padding: 1.125rem 1.5rem 1.5rem;
+  }
+}
+
+.moment-chapter-mini {
+  display: block;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.moment-chapter-mini:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-chapter-mini:hover {
+    transform: none;
+  }
+}
+
+.moment-chapter-mini__label {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #1e293b;
+}
+
+/* —— Program hub hero (enterprise dark editorial band) —— */
+.moment-program-hero--premium {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 3px solid var(--brand-accent);
+  background: linear-gradient(140deg, #071d38 0%, #0a3d70 55%, #0a5aa8 100%);
+}
+
+.moment-program-hero__bg {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-size: cover;
+  background-position: center right;
+}
+
+.moment-program-hero__content {
+  position: relative;
+  z-index: 2;
+}
+
+.moment-program-hero__copy {
+  max-width: 44rem;
+}
+
+.moment-program-hero__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: #7fe0de;
+}
+
+.moment-program-hero__title {
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.moment-program-hero__sub {
+  max-width: 38rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+.moment-program-hero__stat-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.moment-program-hero__stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.45rem 0.95rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  backdrop-filter: blur(6px);
+}
+
+.moment-program-hero__stat-pill strong {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+}
+
+.moment-program-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.9rem;
+}
+
+.moment-program-hero__cta-primary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  background: var(--brand-accent);
+  padding: 0 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #06283f;
+  box-shadow: 0 4px 16px rgba(39, 189, 187, 0.35);
+  transition:
+    background 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.moment-program-hero__cta-primary:hover {
+  background: var(--brand-accent-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(39, 189, 187, 0.42);
+}
+
+.moment-program-hero__cta-secondary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  padding: 0 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.moment-program-hero__cta-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-program-hero__cta-primary:hover {
+    transform: none;
+  }
+}
+
+/* —— L2 chapter hero (enterprise) —— */
+.moment-chapter-hero--premium {
+  --moment-accent: #2563eb;
+  --moment-accent-soft: #dbeafe;
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--moment-accent);
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.moment-chapter-hero__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .moment-chapter-hero__grid {
+    grid-template-columns: 1fr min(360px, 36%);
+    align-items: stretch;
+    gap: 0;
+  }
+}
+
+.moment-chapter-hero__copy {
+  padding: 1.5rem 1.5rem 0;
+}
+
+@media (min-width: 640px) {
+  .moment-chapter-hero__copy {
+    padding: 2rem 2.5rem;
+  }
+}
+
+.moment-chapter-hero__chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.moment-chapter-hero__chip--solid {
+  background: var(--moment-accent);
+  color: #fff;
+}
+
+.moment-chapter-hero__chip--outline {
+  background: #fff;
+  color: #334155;
+  box-shadow: inset 0 0 0 1px #e2e8f0;
+}
+
+.moment-chapter-hero__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #64748b;
+}
+
+.moment-chapter-hero__title {
+  max-width: 42rem;
+  font-size: clamp(1.5rem, 2.8vw, 2.125rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: #0f172a;
+}
+
+.moment-chapter-hero__sub {
+  max-width: 36rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #475569;
+}
+
+.moment-chapter-hero__meta {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.moment-chapter-hero__back {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  padding: 0 1.1rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1e293b;
+  transition:
+    border-color 180ms ease,
+    background 180ms ease;
+}
+
+.moment-chapter-hero__back:hover {
+  background: #f8fafc;
+  border-color: color-mix(in srgb, var(--moment-accent) 45%, #e2e8f0);
+}
+
+.moment-chapter-hero__art {
+  position: relative;
+  min-height: 12rem;
+  border-top: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .moment-chapter-hero__art {
+    min-height: 100%;
+    border-top: 0;
+    border-left: 1px solid #e2e8f0;
+  }
+}
+
+.moment-chapter-hero__art-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center right;
+}
+
+/* —— L2 mood rail (enterprise) —— */
+.moment-mood-rail--premium {
+  --moment-accent: #2563eb;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.moment-mood-rail__masthead {
+  border-bottom: 1px solid #f1f5f9;
+  border-left: 3px solid var(--moment-accent);
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--moment-accent) 7%, #fff) 0%,
+    #fff 60%
+  );
+  padding: 0.8rem 1rem;
+}
+
+@media (min-width: 640px) {
+  .moment-mood-rail__masthead {
+    padding: 0.9rem 1.5rem;
+  }
+}
+
+.moment-mood-rail__tone {
+  font-size: 0.6875rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--moment-accent);
+}
+
+.moment-mood-rail__headline {
+  margin-top: 0.15rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* —— L2 related chapter cards (art-backed) —— */
+.moment-related-card {
+  --moment-accent: #2563eb;
+  position: relative;
+  display: block;
+  min-height: 6.5rem;
+  overflow: hidden;
+  border-radius: 0.875rem;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--moment-accent);
+  background-color: #fff;
+  background-size: cover;
+  background-position: center right;
+  padding: 0.85rem 0.95rem 1.9rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.moment-related-card:hover,
+.moment-related-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--moment-accent) 45%, #e2e8f0);
+  box-shadow:
+    0 4px 12px rgba(15, 23, 42, 0.08),
+    0 12px 28px rgba(15, 23, 42, 0.07);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-related-card:hover,
+  .moment-related-card:focus-visible {
+    transform: none;
+  }
+}
+
+.moment-related-card__arrow {
+  position: absolute;
+  bottom: 0.6rem;
+  right: 0.85rem;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: var(--moment-accent);
+  transition: transform 180ms ease;
+}
+
+.moment-related-card:hover .moment-related-card__arrow {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-related-card:hover .moment-related-card__arrow {
+    transform: none;
+  }
+}
+
+/* —— L1 hub chapter mosaic: postcard tiles (P1) —— */
+.moment-postcard {
+  --moment-accent: #2563eb;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.moment-postcard:hover,
+.moment-postcard:focus-visible {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--moment-accent) 45%, #e2e8f0);
+  box-shadow:
+    0 4px 12px rgba(15, 23, 42, 0.08),
+    0 16px 36px rgba(15, 23, 42, 0.08);
+}
+
+.moment-postcard:focus-visible {
+  outline: 2px solid var(--moment-accent);
+  outline-offset: 2px;
+}
+
+.moment-postcard__art-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.moment-postcard--featured .moment-postcard__art-frame {
+  aspect-ratio: 16 / 7;
+}
+
+@media (min-width: 1024px) {
+  .moment-postcard--featured .moment-postcard__art-frame {
+    aspect-ratio: 21 / 7;
+  }
+}
+
+.moment-postcard__art {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 300ms ease;
+}
+
+.moment-postcard:hover .moment-postcard__art {
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-postcard:hover,
+  .moment-postcard:focus-visible {
+    transform: none;
+  }
+
+  .moment-postcard:hover .moment-postcard__art {
+    transform: none;
+  }
+}
+
+.moment-postcard__body {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem 0.95rem;
+}
+
+.moment-postcard__index {
+  display: flex;
+  align-items: center;
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #94a3b8;
+  font-variant-numeric: tabular-nums;
+}
+
+.moment-postcard__name {
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0f172a;
+}
+
+.moment-postcard:hover .moment-postcard__name {
+  color: var(--brand-link, #0a5aa8);
+}
+
+.moment-postcard__arrow {
+  display: inline-flex;
+  height: 2rem;
+  width: 2rem;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--moment-accent) 10%, #fff);
+  color: var(--moment-accent);
+  font-size: 0.9375rem;
+  font-weight: 800;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--moment-accent) 25%, transparent);
+  transition:
+    transform 200ms ease,
+    background 200ms ease;
+}
+
+.moment-postcard:hover .moment-postcard__arrow {
+  transform: translateX(3px);
+  background: color-mix(in srgb, var(--moment-accent) 16%, #fff);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-postcard:hover .moment-postcard__arrow {
+    transform: none;
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Sports Apparel">
+  
+  <defs>
+    <linearGradient id="icon-sports-apparel-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-sports-apparel-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-sports-apparel-track)"/>
+  <rect x="16" y="28" width="248" height="104" rx="52" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="lane-capsule-icon" data-collection="sports-apparel">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <path d="M124 76l36-14l36 14l22 30l-24 16l-4-12v66h-60v-66l-4 12l-24-16z" fill="#ffffff"/>
+    <path d="M146 62q14 12 28 0" fill="none" stroke="#042f2e" stroke-width="4"/>
+    <path d="M130 150h60" stroke="#0d9488" stroke-width="4"/>
+    <path d="M148 108h24M148 120h24M148 132h24" stroke="#0d9488" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+  <!-- sports-feel-good-icon-v2 -->
+</svg>

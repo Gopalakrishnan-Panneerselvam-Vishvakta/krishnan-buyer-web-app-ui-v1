@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-label="Sports and fitness">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="90" y="260" width="220" height="40" rx="20" fill="#27bdbb"/>
+  <circle cx="90" cy="280" r="20" fill="#1fa8a6"/>
+  <circle cx="90" cy="280" r="10" fill="#99f6e4"/>
+  <rect x="140" y="320" width="50" height="10" rx="3" fill="#475569"/>
+  <rect x="130" y="310" width="16" height="30" rx="4" fill="#1e293b"/>
+  <rect x="184" y="310" width="16" height="30" rx="4" fill="#1e293b"/>
+  <rect x="230" y="325" width="45" height="9" rx="3" fill="#475569"/>
+  <rect x="222" y="315" width="14" height="28" rx="4" fill="#334155"/>
+  <rect x="268" y="315" width="14" height="28" rx="4" fill="#334155"/>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Laundry &amp; Garment Care">
+  
+  <defs>
+    <linearGradient id="icon-laundry-and-garment-care-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-laundry-and-garment-care-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-laundry-and-garment-care-utility)"/>
+  <rect x="16" y="28" width="248" height="104" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-chip-icon" data-collection="laundry-and-garment-care">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <rect x="84" y="64" width="92" height="112" rx="10" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <circle cx="130" cy="126" r="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M110 118q20 18 40 0" stroke="#3b82f6" stroke-width="3" fill="none"/>
+    <path d="M92 80h24M148 80h16" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M196 152l22-58h30l-8 58z" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M206 130h40" stroke="#1d4ed8" stroke-width="2.6"/>
+    <rect x="66" y="180" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-icon-v2 -->
+</svg>

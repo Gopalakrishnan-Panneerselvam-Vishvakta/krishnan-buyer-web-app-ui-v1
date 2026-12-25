@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Curated gallery collections">
+  
+  <defs>
+    <linearGradient id="tile-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="55%" stop-color="#faf6f1"/>
+      <stop offset="100%" stop-color="#f2eadf"/>
+    </linearGradient>
+    <linearGradient id="tile-mat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="100%" stop-color="#fdf1f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-paper)"/>
+  <rect x="150" y="50" width="500" height="380" fill="#7c4a3a"/>
+  <rect x="166" y="66" width="468" height="348" fill="url(#tile-mat)"/>
+  <g id="decor-premium-gallery" data-decor-premium-art="v1" data-decor-feel-good-art-v2="hub-tile" data-collection="hub-tile">
+    <g transform="translate(190 110) scale(1.3)">
+    <path d="M0 296h560" stroke="#7c4a3a" stroke-width="4" opacity="0.4"/>
+    
+    <g transform="translate(30 34)">
+      <rect x="-10" y="-10" width="170" height="130" fill="#7c4a3a" stroke="#5d372b" stroke-width="2"/>
+      <rect width="150" height="110" fill="url(#tile-mat)"/>
+      <path d="M14 88l38-46l30 34l22-24l32 36z" fill="#be123c" opacity="0.72"/><circle cx="40" cy="34" r="12" fill="#d4a373"/>
+    </g>
+    
+    <g transform="translate(226 20)">
+      <rect x="-8" y="-8" width="120" height="154" fill="#7c4a3a" stroke="#5d372b" stroke-width="2"/>
+      <rect width="104" height="138" fill="url(#tile-mat)"/>
+      <path d="M52 22q-30 44 0 74q14 16 30 0q22-30 0-74q-16-12-30 0z" fill="#be123c" opacity="0.8" transform="translate(0 14)"/>
+    </g>
+    
+    <g transform="translate(376 44)">
+      <rect x="-10" y="-10" width="170" height="116" fill="#7c4a3a" stroke="#5d372b" stroke-width="2"/>
+      <rect width="150" height="96" fill="url(#tile-mat)"/>
+      <circle cx="46" cy="48" r="28" fill="#fda4af" opacity="0.85"/><path d="M92 76q22-40 44-8" stroke="#4d7c0f" stroke-width="4" fill="none"/>
+    </g>
+    
+    <g transform="translate(70 186)">
+      <rect x="-8" y="-8" width="124" height="92" fill="#7c4a3a" stroke="#5d372b" stroke-width="2"/>
+      <rect width="108" height="76" fill="url(#tile-mat)"/>
+      <path d="M20 56q34-30 68 0" stroke="#d4a373" stroke-width="5" fill="none"/><circle cx="54" cy="30" r="10" fill="#be123c"/>
+    </g>
+    
+    <g transform="translate(236 196)">
+      <rect x="-7" y="-7" width="102" height="80" fill="#7c4a3a" stroke="#5d372b" stroke-width="2"/>
+      <rect width="88" height="66" fill="url(#tile-mat)"/>
+      <circle cx="44" cy="33" r="20" fill="#fff" stroke="#7c4a3a" stroke-width="4"/><path d="M44 33V19M44 33l10 8" stroke="#431407" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path d="M400 296v-70h84v70" fill="#f2eadf" stroke="#7c4a3a" stroke-width="3"/>
+    <path d="M418 226q-14 26 0 40q8 8 20 0q14-14 0-40q-10-8-20 0z" fill="#be123c" opacity="0.85" transform="translate(12 -18)"/>
+    <path d="M452 208v-14M444 200q8-6 16 0" stroke="#4d7c0f" stroke-width="3" fill="none"/></g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#7c4a3a" opacity="0.85"/>
+  <!-- decor-feel-good-tile-v2 -->
+</svg>

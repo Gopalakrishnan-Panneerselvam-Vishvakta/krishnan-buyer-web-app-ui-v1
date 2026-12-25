@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Large Appliances">
+  
+  <defs>
+    <linearGradient id="icon-large-appliances-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-large-appliances-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-large-appliances-utility)"/>
+  <rect x="16" y="28" width="248" height="104" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-chip-icon" data-collection="large-appliances">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <rect x="86" y="52" width="70" height="128" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M86 100h70" stroke="#475569" stroke-width="3"/>
+    <path d="M144 76v14M144 116v20" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+    <rect x="176" y="72" width="66" height="108" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <circle cx="209" cy="126" r="26" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <circle cx="209" cy="126" r="12" fill="none" stroke="#3b82f6" stroke-width="2.6"/>
+    <path d="M186 88h20" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <rect x="64" y="184" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-icon-v2 -->
+</svg>

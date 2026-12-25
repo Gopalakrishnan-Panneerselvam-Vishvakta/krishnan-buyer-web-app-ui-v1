@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Fitness &amp; Yoga">
+  
+  <defs>
+    <linearGradient id="tile-fitness-and-yoga-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="tile-fitness-and-yoga-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-fitness-and-yoga-track)"/>
+  <circle cx="640" cy="80" r="160" fill="url(#tile-fitness-and-yoga-wash)" opacity="0.55"/>
+  <g transform="translate(0 444)">
+    <path d="M0 8h800" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 28h800" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-tile" data-collection="fitness-and-yoga">
+    <g transform="translate(180 70) scale(1.2)">
+      
+    <rect x="76" y="98" width="20" height="60" rx="6" fill="#042f2e"/>
+    <rect x="100" y="110" width="14" height="36" rx="5" fill="#042f2e" opacity="0.8"/>
+    <rect x="118" y="122" width="88" height="12" rx="6" fill="#0f766e"/>
+    <rect x="210" y="110" width="14" height="36" rx="5" fill="#042f2e" opacity="0.8"/>
+    <rect x="228" y="98" width="20" height="60" rx="6" fill="#042f2e"/>
+    <path d="M92 182q68-24 140 0" stroke="#a3e635" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+  <!-- sports-feel-good-tile-v2 -->
+</svg>

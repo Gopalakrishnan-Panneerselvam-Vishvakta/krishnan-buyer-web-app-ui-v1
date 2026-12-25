@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Audio">
+  <rect width="200" height="200" rx="12" fill="#ede9fe"/>
+  <text x="100" y="108" text-anchor="middle" fill="#5b21b6" font-family="system-ui,sans-serif" font-size="16" font-weight="600">Audio</text>
+</svg>

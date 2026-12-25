@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Wall Lights">
+  
+  <defs>
+    <linearGradient id="icon-wall-lights-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="icon-wall-lights-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-wall-lights-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-wall-lights-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M16 88 Q120 16 224 88 V264 H16 Z" fill="url(#icon-wall-lights-room)"/>
+  <circle cx="196" cy="52" r="52" fill="url(#icon-wall-lights-edge)" opacity="0.8"/>
+  
+    <circle cx="196" cy="52" r="32" fill="url(#icon-wall-lights-pool)"/>
+    <circle cx="196" cy="52" r="10" fill="#fbbf24"/>
+    <circle cx="196" cy="52" r="4.2" fill="#ffffff"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="lantern-arch-icon" data-collection="wall-lights">
+    <g transform="translate(18 36) scale(0.58)">
+      
+    <path d="M84 30v160M236 30v160" stroke="#fffdf7" stroke-width="10"/>
+    <path d="M84 96h26M236 96h-26" stroke="#78716c" stroke-width="4"/>
+    <path d="M110 82v28h20v-28zM210 82v28h-20v-28z" fill="#fffdf7" stroke="#fbbf24" stroke-width="2.6"/>
+    
+    <circle cx="120" cy="96" r="23.8" fill="url(#icon-wall-lights-pool)"/>
+    <circle cx="120" cy="96" r="7" fill="#fbbf24"/>
+    <circle cx="120" cy="96" r="3.15" fill="#ffffff"/>
+    <circle cx="200" cy="96" r="23.8" fill="url(#icon-wall-lights-pool)"/>
+    <circle cx="200" cy="96" r="7" fill="#fbbf24"/>
+    <circle cx="200" cy="96" r="3.15" fill="#ffffff"/>
+    <path d="M120 70q22-10 40 0M200 70q-22-10-40 0" stroke="#fde68a" stroke-width="2" fill="none" opacity="0.45"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-icon-v2 -->
+</svg>

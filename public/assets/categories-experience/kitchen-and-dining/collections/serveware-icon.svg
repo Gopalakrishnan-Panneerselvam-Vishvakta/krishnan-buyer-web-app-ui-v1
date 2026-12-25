@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Serveware">
+  
+  <defs>
+    <linearGradient id="icon-serveware-board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4227"/>
+      <stop offset="60%" stop-color="#14351f"/>
+      <stop offset="100%" stop-color="#0f2917"/>
+    </linearGradient>
+    <linearGradient id="icon-serveware-fresh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="55%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#ecfccb"/>
+    </linearGradient>
+    <radialGradient id="icon-serveware-chalkwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#bbf7d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#icon-serveware-fresh)" rx="52"/>
+  <circle cx="196" cy="44" r="56" fill="url(#icon-serveware-chalkwash)"/>
+  <circle cx="196" cy="44" r="12" fill="#facc15" opacity="0.75"/>
+  
+  <g id="kitchen-premium-market" data-kitchen-premium-art="v1" data-collection="serveware">
+    <g transform="translate(20 32) scale(0.58)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#bbf7d0" opacity="0.5"/>
+    <path d="M76 140h168" stroke="#14351f" stroke-width="3" stroke-linecap="round"/>
+    <path d="M96 140a64 34 0 0 1 128 0" fill="#fff" stroke="#15803d" stroke-width="2"/>
+    <circle cx="160" cy="104" r="7" fill="#15803d"/>
+    <ellipse cx="160" cy="146" rx="92" ry="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6"/>
+    <path d="M118 160q42 12 84 0" stroke="#15803d" stroke-width="2" stroke-dasharray="3 6" fill="none" opacity="0.7"/>
+    </g>
+  </g>
+  <!-- kitchen-feel-good-art-v2 -->
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Floor Lamps">
+  
+  <defs>
+    <linearGradient id="hero-floor-lamps-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="hero-floor-lamps-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-floor-lamps-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-floor-lamps-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-floor-lamps-room)"/>
+  <circle cx="1180" cy="90" r="210" fill="url(#hero-floor-lamps-edge)" opacity="0.75"/>
+  <ellipse cx="420" cy="500" rx="320" ry="56" fill="url(#hero-floor-lamps-floorpool)"/>
+  
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="collection-vignette" data-collection="floor-lamps">
+    <g transform="translate(780 130) scale(1.35)">
+      
+    <path d="M60 200h200" stroke="#78716c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M132 44h56l-10 36h-36z" fill="#fffdf7" stroke="#fbbf24" stroke-width="3"/>
+    
+    <circle cx="160" cy="68" r="30.599999999999998" fill="url(#hero-floor-lamps-pool)"/>
+    <circle cx="160" cy="68" r="9" fill="#fbbf24"/>
+    <circle cx="160" cy="68" r="4.05" fill="#ffffff"/>
+    <path d="M160 80v112" stroke="#78716c" stroke-width="5"/>
+    <path d="M132 196q28-12 56 0" fill="none" stroke="#78716c" stroke-width="5"/>
+    <path d="M226 118q20 10 14 40l-14 34" fill="none" stroke="#94a3b8" stroke-width="4"/>
+    <path d="M214 108h28l-6 18h-18z" fill="#fffdf7" stroke="#fbbf24" stroke-width="2.6"/>
+    
+    <circle cx="228" cy="120" r="20.4" fill="url(#hero-floor-lamps-pool)"/>
+    <circle cx="228" cy="120" r="6" fill="#fbbf24"/>
+    <circle cx="228" cy="120" r="2.7" fill="#ffffff"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+</svg>

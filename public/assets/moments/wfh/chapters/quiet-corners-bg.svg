@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#eef2ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#eef2ff" stop-opacity="0.9"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <circle cx="472" cy="176" r="140" fill="#4f46e5" opacity="0.06"/>
+  <circle cx="472" cy="176" r="140" fill="none" stroke="#4f46e5" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="472" cy="176" r="172" fill="none" stroke="#4f46e5" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M96 296 L620 296" stroke="#4f46e5" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M40 310 L600 310" stroke="#4f46e5" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M604 0 L640 0 L640 36 Z" fill="#4f46e5" opacity="0.16"/>
+  
+    <g transform="translate(26 24)" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" opacity="0.6">
+      <path d="M0 8 L34 8 M0 20 L34 20 M0 32 L34 32"/>
+      <path d="M4 8 L4 2 M30 8 L30 2"/>
+    </g>
+  <g transform="translate(352 76)" fill="none" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M62 118 L62 72 Q62 58 80 58 L136 58 Q154 58 154 72 L154 118" fill="#eef2ff"/>
+    <rect x="42" y="108" width="24" height="46" rx="10"/>
+    <rect x="150" y="108" width="24" height="46" rx="10"/>
+    <path d="M66 118 L150 118 M66 154 L150 154" stroke-width="2"/>
+    <path d="M52 154 L52 174 M164 154 L164 174"/>
+    <path d="M202 118 C202 100 216 96 218 82 C228 96 222 112 202 124 Z" fill="#eef2ff" stroke-width="2"/>
+    <path d="M208 124 L208 148" stroke-width="2"/>
+    <path d="M196 148 L220 148 L216 170 L200 170 Z" stroke-width="2"/>
+  </g>
+  <!-- P3.2 chapter motif: quiet-corners → armchair (category) -->
+</svg>

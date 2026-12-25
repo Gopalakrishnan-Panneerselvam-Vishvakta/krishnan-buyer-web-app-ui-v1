@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Beds">
+  
+  <defs>
+    <linearGradient id="side-beds-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="45%" stop-color="#dbeafe"/>
+      <stop offset="88%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <radialGradient id="side-beds-moonhalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fef9c3" stop-opacity="0.45"/>
+      <stop offset="40%" stop-color="#0ea5e9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="side-beds-lampglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#fcd34d" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="side-beds-hill-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="side-beds-hill-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="side-beds-duvet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#side-beds-sky)"/>
+  
+  <defs>
+    <radialGradient id="side-beds-feel-good-wash" cx="72%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbcfe8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#side-beds-feel-good-wash)"/>
+  <g opacity="0.38">
+    <circle cx="0" cy="206" r="1.3" fill="#bae6fd" opacity="0.47" id="side-beds-star-0"/>
+    <path d="M0 198v16M-8 206h16" stroke="#bae6fd" stroke-width="1" stroke-linecap="round" opacity="0.33"/>
+    <circle cx="341" cy="74" r="2.2" fill="#bae6fd" opacity="0.77" id="side-beds-star-1"/>
+    <circle cx="347" cy="153" r="1.9" fill="#bae6fd" opacity="0.80" id="side-beds-star-2"/>
+    <circle cx="155" cy="84" r="2.1" fill="#bae6fd" opacity="0.73" id="side-beds-star-3"/>
+    <circle cx="34" cy="153" r="1.6" fill="#bae6fd" opacity="0.86" id="side-beds-star-4"/>
+    <circle cx="517" cy="27" r="1.7" fill="#bae6fd" opacity="0.86" id="side-beds-star-5"/>
+    <circle cx="441" cy="144" r="1.8" fill="#bae6fd" opacity="0.85" id="side-beds-star-6"/>
+    <path d="M441 135v18M432 144h18" stroke="#bae6fd" stroke-width="1" stroke-linecap="round" opacity="0.59"/>
+    <circle cx="238" cy="75" r="2.3" fill="#bae6fd" opacity="0.53" id="side-beds-star-7"/>
+    <circle cx="98" cy="66" r="1.6" fill="#bae6fd" opacity="0.51" id="side-beds-star-8"/>
+    <circle cx="600" cy="124" r="2.1" fill="#bae6fd" opacity="0.83" id="side-beds-star-9"/>
+    <circle cx="38" cy="61" r="1.8" fill="#bae6fd" opacity="0.63" id="side-beds-star-10"/>
+    <circle cx="270" cy="43" r="2.4" fill="#bae6fd" opacity="0.38" id="side-beds-star-11"/>
+    <circle cx="234" cy="77" r="2.0" fill="#bae6fd" opacity="0.86" id="side-beds-star-12"/>
+    <path d="M234 70v14M227 77h14" stroke="#bae6fd" stroke-width="1" stroke-linecap="round" opacity="0.60"/>
+    <circle cx="106" cy="91" r="1.3" fill="#bae6fd" opacity="0.55" id="side-beds-star-13"/>
+  </g>
+  <circle cx="520" cy="72" r="68.2" fill="url(#side-beds-moonhalo)"/>
+  <circle cx="520" cy="72" r="26.84" fill="#fef3c7" opacity="0.16"/>
+  <circle cx="520" cy="72" r="22" fill="#fde68a"/>
+  <circle cx="529.24" cy="68.04" r="20.240000000000002" fill="#dbeafe" opacity="0.35"/>
+  <circle cx="513.4" cy="66.5" r="3.08" fill="#fcd34d" opacity="0.8"/>
+  <circle cx="518.9" cy="78.6" r="2.2" fill="#fcd34d" opacity="0.7"/>
+  <path d="M0 264q89.60000000000001 -44 192 -12t166.4 -6q128 26 281.6 -16V360H0z" fill="url(#side-beds-hill-far)" opacity="0.85"/>
+  <path d="M0 308q115.19999999999999 -34 256 -4t217.60000000000002 2q89.60000000000001 14 166.4 -12V360H0z" fill="url(#side-beds-hill-near)"/>
+  
+  <g id="beds-premium-dusk" data-beds-premium-art="v1" data-collection="beds">
+    <g transform="translate(150 88) scale(1.15)">
+      
+    <ellipse cx="160" cy="152" rx="132" ry="10" fill="#64748b" opacity="0.55"/>
+    <rect x="70" y="60" width="16" height="88" rx="4" fill="#64748b"/>
+    <rect x="70" y="64" width="16" height="80" rx="4" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.5"/>
+    <rect x="86" y="104" width="170" height="26" rx="8" fill="#64748b" stroke="#0ea5e9" stroke-width="1.5"/>
+    <rect x="92" y="92" width="70" height="18" rx="9" fill="#ffffff" opacity="0.85"/>
+    <rect x="86" y="130" width="170" height="6" rx="3" fill="#38bdf8" opacity="0.6"/>
+    <rect x="92" y="136" width="10" height="14" rx="2" fill="#64748b"/>
+    <rect x="240" y="136" width="10" height="14" rx="2" fill="#64748b"/>
+    </g>
+  </g>
+  <!-- beds-feel-good-art-v2 -->
+</svg>

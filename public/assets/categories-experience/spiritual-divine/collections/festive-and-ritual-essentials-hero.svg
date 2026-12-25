@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Festive &amp; Ritual Essentials">
+  
+  <defs>
+    <linearGradient id="hero-festive-and-ritual-essentials-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="hero-festive-and-ritual-essentials-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-festive-and-ritual-essentials-dawnsky)"/>
+  <ellipse cx="1160" cy="120" rx="440" ry="220" fill="url(#hero-festive-and-ritual-essentials-halo)" opacity="0.65"/>
+  <path d="M846.8 460V250a190 190 0 0 1 380 0V460" fill="none" stroke="#b45309" stroke-width="5"/>
+  
+    <ellipse cx="90" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="90" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M90 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="90" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="240" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="240" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M240 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="240" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="390" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="390" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M390 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="390" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="540" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="540" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M540 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="540" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="690" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="690" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M690 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="690" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="840" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="840" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M840 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="840" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="990" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="990" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M990 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="990" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1140" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1140" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1140 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1140" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1290" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1290" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1290 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1290" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1440" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1440" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1440 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1440" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="collection-chapter-hero" data-collection="festive-and-ritual-essentials">
+    <g transform="translate(780 90) scale(1.35)">
+      
+    <path d="M120 96q40-26 80 0l-8 12q-32-18-64 0z" fill="#f59e0b"/>
+    <path d="M126 108l8 14M146 100l6 16M166 100l-2 16M186 108l-8 14" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M134 176v-30q0-18 26-18t26 18v30" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+    <path d="M144 142q16 10 32 0" stroke="#b45309" stroke-width="2.6" fill="none"/>
+    <circle cx="160" cy="120" r="7" fill="#c2410c"/>
+    <path d="M150 176h20" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    
+    <ellipse cx="96" cy="170" rx="14.4" ry="6.3" fill="#b45309"/>
+    <ellipse cx="96" cy="168.2" rx="9.9" ry="3.6" fill="#c2410c"/>
+    <path d="M96 166.4q-4.5 -7.2 0 -14.4q4.5 7.2 0 14.4z" fill="#f59e0b"/>
+    <circle cx="96" cy="158.3" r="2.7" fill="#fde68a"/>
+    <ellipse cx="224" cy="170" rx="14.4" ry="6.3" fill="#b45309"/>
+    <ellipse cx="224" cy="168.2" rx="9.9" ry="3.6" fill="#c2410c"/>
+    <path d="M224 166.4q-4.5 -7.2 0 -14.4q4.5 7.2 0 14.4z" fill="#f59e0b"/>
+    <circle cx="224" cy="158.3" r="2.7" fill="#fde68a"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+</svg>

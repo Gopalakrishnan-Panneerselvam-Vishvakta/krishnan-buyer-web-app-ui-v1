@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img">
+<rect width="640" height="360" fill="#ffe4e6"/>
+<rect x="0" y="250" width="640" height="110" fill="#fda4af"/>
+<!-- blocks -->
+<rect x="130" y="180" width="80" height="80" rx="14" fill="#f43f5e"/>
+<rect x="220" y="180" width="80" height="80" rx="14" fill="#3b82f6"/>
+<rect x="175" y="95" width="80" height="80" rx="14" fill="#fbbf24"/>
+<!-- ball -->
+<circle cx="420" cy="190" r="55" fill="#22c55e"/>
+<path d="M370 190 Q420 150 470 190 Q420 230 370 190" fill="#86efac"/>
+<!-- star -->
+<polygon points="540,70 552,105 590,105 560,128 572,165 540,142 508,165 520,128 490,105 528,105" fill="#facc15"/>
+</svg>

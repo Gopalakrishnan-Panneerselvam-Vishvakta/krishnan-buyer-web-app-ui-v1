@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Idols &amp; Figurines">
+  
+  <defs>
+    <linearGradient id="tile-idols-and-figurines-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="tile-idols-and-figurines-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-idols-and-figurines-dawnsky)"/>
+  <ellipse cx="400" cy="180" rx="330" ry="190" fill="url(#tile-idols-and-figurines-halo)"/>
+  <path d="M220 440V220a180 180 0 0 1 360 0V440" fill="none" stroke="#b45309" stroke-width="5"/>
+  
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="collection-chapter-tile" data-collection="idols-and-figurines">
+    <g transform="translate(180 110) scale(1.35)">
+      
+    <path d="M160 60q-34 18-34 52q0 22 14 34h40q14-12 14-34q0-34-34-52z" fill="#f59e0b" opacity="0.9"/>
+    <circle cx="160" cy="102" r="18" fill="#fffbf5"/>
+    <path d="M146 150q14 10 28 0" stroke="#c2410c" stroke-width="3" fill="none"/>
+    <rect x="112" y="150" width="96" height="14" rx="6" fill="#b45309"/>
+    <rect x="100" y="164" width="120" height="12" rx="6" fill="#9a3412"/>
+    
+    <ellipse cx="84" cy="176" rx="14.4" ry="6.3" fill="#b45309"/>
+    <ellipse cx="84" cy="174.2" rx="9.9" ry="3.6" fill="#c2410c"/>
+    <path d="M84 172.4q-4.5 -7.2 0 -14.4q4.5 7.2 0 14.4z" fill="#f59e0b"/>
+    <circle cx="84" cy="164.3" r="2.7" fill="#fde68a"/>
+    <ellipse cx="236" cy="176" rx="14.4" ry="6.3" fill="#b45309"/>
+    <ellipse cx="236" cy="174.2" rx="9.9" ry="3.6" fill="#c2410c"/>
+    <path d="M236 172.4q-4.5 -7.2 0 -14.4q4.5 7.2 0 14.4z" fill="#f59e0b"/>
+    <circle cx="236" cy="164.3" r="2.7" fill="#fde68a"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#c2410c" opacity="0.8"/>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-tile-v2 -->
+</svg>

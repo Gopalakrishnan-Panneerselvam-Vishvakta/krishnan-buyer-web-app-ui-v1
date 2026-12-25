@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-label="Wireless headphones">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <circle cx="200" cy="230" r="130" fill="#cbd5e1" opacity="0.35"/>
+  <path d="M115 210 Q115 120 200 120 Q285 120 285 210 L285 280 Q285 330 240 330 L215 330 L215 250 L185 250 L185 330 L160 330 Q115 330 115 280 Z" fill="#0f172a"/>
+  <path d="M125 220 Q125 140 200 140 Q275 140 275 220" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+  <rect x="108" y="215" width="34" height="90" rx="16" fill="#1e293b"/>
+  <rect x="258" y="215" width="34" height="90" rx="16" fill="#1e293b"/>
+  <rect x="118" y="235" width="14" height="50" rx="6" fill="#27bdbb"/>
+  <rect x="268" y="235" width="14" height="50" rx="6" fill="#27bdbb"/>
+  <circle cx="200" cy="175" r="8" fill="#27bdbb"/>
+</svg>

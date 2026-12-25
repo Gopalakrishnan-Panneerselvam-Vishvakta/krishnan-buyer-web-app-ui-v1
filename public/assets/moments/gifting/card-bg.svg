@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#fce7f3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <rect width="800" height="360" fill="url(#grid)"/>
+  <circle cx="672" cy="140" r="150" fill="none" stroke="#db2777" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="672" cy="140" r="112" fill="#db2777" opacity="0.05"/>
+  <path d="M0 332 L800 332" stroke="#db2777" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M0 344 L800 344" stroke="#db2777" stroke-opacity="0.08" stroke-width="1"/>
+  <path d="M760 0 L800 0 L800 40 Z" fill="#db2777" opacity="0.16"/>
+  
+    <g transform="translate(544 60)" fill="none" stroke="#db2777" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="38" y="112" width="144" height="104" rx="10" />
+      <rect x="26" y="84" width="168" height="34" rx="8" fill="#fce7f3" />
+      <path d="M110 84 L110 216" />
+      <path d="M110 84 C96 60 66 58 66 76 C66 92 92 88 110 84 Z" fill="#fce7f3" stroke-width="2" />
+      <path d="M110 84 C124 60 154 58 154 76 C154 92 128 88 110 84 Z" fill="#fce7f3" stroke-width="2" />
+      <circle cx="196" cy="60" r="4" fill="#db2777" stroke="none" opacity="0.5" />
+      <circle cx="30" cy="52" r="3" fill="#db2777" stroke="none" opacity="0.4" />
+    </g>
+  <!-- P3.1 enterprise art: gifting -->
+</svg>

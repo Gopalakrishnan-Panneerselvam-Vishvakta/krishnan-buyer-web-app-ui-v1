@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img">
+<rect width="320" height="320" fill="#fef2f2"/>
+<circle cx="160" cy="160" r="118" fill="#fecaca"/>
+<!-- dumbbell -->
+<rect x="95" y="145" width="130" height="30" rx="12" fill="#991b1b"/>
+<rect x="70" y="120" width="40" height="80" rx="12" fill="#dc2626"/>
+<rect x="210" y="120" width="40" height="80" rx="12" fill="#dc2626"/>
+<circle cx="90" cy="160" r="8" fill="#fecaca"/>
+<circle cx="230" cy="160" r="8" fill="#fecaca"/>
+</svg>

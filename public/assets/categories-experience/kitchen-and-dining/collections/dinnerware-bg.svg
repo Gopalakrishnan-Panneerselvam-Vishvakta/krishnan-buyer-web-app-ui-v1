@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Dinnerware">
+  
+  <defs>
+    <linearGradient id="tile-board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4227"/>
+      <stop offset="60%" stop-color="#14351f"/>
+      <stop offset="100%" stop-color="#0f2917"/>
+    </linearGradient>
+    <linearGradient id="tile-fresh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="55%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#ecfccb"/>
+    </linearGradient>
+    <radialGradient id="tile-chalkwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#bbf7d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-fresh)"/>
+  
+  <path d="M0 424q200 -18 400 0t400 -4V480H0z" fill="#bbf7d0" opacity="0.4"/>
+  <path d="M60 446q-14 2-16 16q12 2 16-16z" fill="#15803d" opacity="0.75"/>
+  <circle cx="190" cy="454" r="9" fill="#ef4444" opacity="0.8"/><path d="M190 445q3-5 7-5" stroke="#15803d" stroke-width="2" fill="none"/>
+  <ellipse cx="320" cy="454" rx="11" ry="7" fill="#facc15" opacity="0.85"/>
+  <path d="M450 446q-14 2-16 16q12 2 16-16z" fill="#15803d" opacity="0.75"/>
+  <circle cx="580" cy="454" r="9" fill="#ef4444" opacity="0.8"/><path d="M580 445q3-5 7-5" stroke="#15803d" stroke-width="2" fill="none"/>
+  <ellipse cx="710" cy="454" rx="11" ry="7" fill="#facc15" opacity="0.85"/>
+  
+  <g id="kitchen-premium-market" data-kitchen-premium-art="v1" data-collection="dinnerware">
+    <g transform="translate(190 120) scale(1.1)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#bbf7d0" opacity="0.5"/>
+    <circle cx="140" cy="118" r="46" fill="#fff" stroke="#15803d" stroke-width="2"/>
+    <circle cx="140" cy="118" r="30" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="3"/>
+    <circle cx="140" cy="118" r="10" fill="#bbf7d0"/>
+    <rect x="206" y="86" width="10" height="64" rx="4" fill="#14351f"/>
+    <path d="M206 86q-8 12 0 24" fill="none" stroke="#14351f" stroke-width="3"/>
+    <rect x="230" y="86" width="8" height="64" rx="4" fill="#14351f"/>
+    <path d="M230 86v18h8V86" fill="#14351f"/>
+    <path d="M92 150h96" stroke="#15803d" stroke-width="2" stroke-dasharray="3 6" opacity="0.7"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#15803d" opacity="0.8"/>
+  <!-- kitchen-feel-good-art-v2 -->
+  <!-- kitchen-feel-good-tile-v2 -->
+</svg>

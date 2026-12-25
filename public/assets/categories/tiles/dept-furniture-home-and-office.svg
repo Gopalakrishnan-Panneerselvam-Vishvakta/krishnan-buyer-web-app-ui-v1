@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fef3c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#b45309" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#b45309" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#b45309" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#b45309" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M40 150 L40 106 Q40 92 56 92 L200 92 Q216 92 216 106 L216 150" fill="#fef3c7"/>
+    <rect x="12" y="142" width="30" height="58" rx="13"/>
+    <rect x="214" y="142" width="30" height="58" rx="13"/>
+    <path d="M40 150 L216 150 M40 200 L216 200 M128 150 L128 200" stroke-width="2.5"/>
+    <path d="M26 200 L26 224 M230 200 L230 224"/>
+    <path d="M296 60 L344 60 L334 92 L306 92 Z" fill="#fef3c7"/>
+    <path d="M320 92 L320 196" stroke-width="2.5"/>
+    <ellipse cx="320" cy="202" rx="26" ry="7"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Rooms that work as hard as you do</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="384" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#b45309" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="364" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#b45309">GODREJ INTERIO</text>
+  </g>
+  <!-- sponsored dept banner: furniture-home-and-office / Godrej Interio -->
+</svg>

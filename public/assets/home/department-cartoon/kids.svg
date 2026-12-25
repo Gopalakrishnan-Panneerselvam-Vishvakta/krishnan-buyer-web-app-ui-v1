@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img">
+<rect width="320" height="320" fill="#fff1f2"/>
+<circle cx="160" cy="160" r="118" fill="#fecdd3"/>
+<!-- blocks / toy -->
+<rect x="95" y="170" width="60" height="60" rx="12" fill="#f43f5e"/>
+<rect x="165" y="170" width="60" height="60" rx="12" fill="#3b82f6"/>
+<rect x="130" y="100" width="60" height="60" rx="12" fill="#fbbf24"/>
+<circle cx="160" cy="130" r="12" fill="#fff" opacity="0.7"/>
+<text x="125" y="210" font-size="28" font-family="system-ui,sans-serif" font-weight="700" fill="#fff">A</text>
+<text x="185" y="210" font-size="28" font-family="system-ui,sans-serif" font-weight="700" fill="#fff">B</text>
+</svg>

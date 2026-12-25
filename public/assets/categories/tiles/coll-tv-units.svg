@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="TV Units">
+<rect width="800" height="800" fill="#f8fafc"/>
+
+<rect x="200" y="220" width="400" height="230" rx="20" fill="#334155"/>
+<rect x="222" y="242" width="356" height="186" rx="12" fill="#94a3b8"/>
+<rect x="160" y="480" width="480" height="90" rx="20" fill="#475569"/>
+<rect x="200" y="505" width="120" height="40" rx="10" fill="#cbd5e1"/>
+<rect x="480" y="505" width="120" height="40" rx="10" fill="#cbd5e1"/>
+
+</svg>

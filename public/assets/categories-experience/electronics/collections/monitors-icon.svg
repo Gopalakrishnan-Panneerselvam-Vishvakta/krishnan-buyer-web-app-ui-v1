@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Monitors">
+  
+  <defs>
+    <linearGradient id="icon-monitors-desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="48%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+    <linearGradient id="icon-monitors-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="icon-monitors-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-monitors-desk)"/>
+  <rect x="56" y="24" width="168" height="112" rx="16" fill="#f0f9ff" stroke="#0284c7" stroke-width="3"/>
+  <circle cx="206" cy="40" r="8" fill="#0284c7" opacity="0.92"/>
+  <circle cx="206" cy="40" r="14" fill="#67e8f9" opacity="0.22"/>
+  <g id="electronics-premium-pulse" data-electronics-premium-art="v1" data-electronics-feel-good-art-v2="signal-node-icon" data-collection="monitors">
+    <g transform="translate(72 28) scale(0.42)">
+      
+    <rect x="76" y="44" width="168" height="106" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="3"/>
+    <rect x="86" y="54" width="148" height="86" rx="4" fill="#bae6fd"/>
+    <path d="M96 82h60M96 96h84M96 110h48" stroke="#67e8f9" stroke-width="3" opacity="0.55" stroke-linecap="round"/>
+    <path d="M160 150v22" stroke="#94a3b8" stroke-width="6"/>
+    <path d="M128 178h64" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="244" cy="44" r="4" fill="#0284c7"/>
+    </g>
+  </g>
+  <!-- electronics-feel-good-art-v2 -->
+  <!-- electronics-feel-good-icon-v2 -->
+</svg>

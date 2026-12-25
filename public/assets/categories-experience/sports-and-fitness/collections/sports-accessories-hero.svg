@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Sports Accessories">
+  
+  <defs>
+    <linearGradient id="hero-sports-accessories-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-sports-accessories-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-sports-accessories-track)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-sports-accessories-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#ccfbf1" opacity="0.35"/>
+  <g transform="translate(0 512)">
+    <path d="M0 20h1440" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 40h1440" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-hero" data-collection="sports-accessories">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <rect x="80" y="84" width="44" height="96" rx="10" fill="#ffffff"/>
+    <rect x="90" y="72" width="24" height="18" rx="5" fill="#a3e635"/>
+    <path d="M88 112h28M88 128h28" stroke="#0d9488" stroke-width="3"/>
+    <path d="M150 100h72q14 0 14 14v52q0 14-14 14h-72q-14 0-14-14v-52q0-14 14-14z" fill="#042f2e"/>
+    <path d="M162 100v-12q0-10 12-10h24q12 0 12 10v12" fill="none" stroke="#a3e635" stroke-width="5"/>
+    <path d="M150 132h86" stroke="#a3e635" stroke-width="4"/>
+    <circle cx="252" cy="88" r="14" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <path d="M252 80v8l6 4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-hidden="true">
+  <rect width="120" height="140" rx="8" fill="#ffedd5" opacity="0.25"/>
+  <path d="M16 28 Q60 10 104 28 V92 Q60 110 16 92 Z" fill="#ffffff" stroke="#e8590c" stroke-width="2" opacity="0.96"/>
+  <path d="M48 92 L60 112 L72 92 Z" fill="#ffffff" stroke="#e8590c" stroke-width="2" stroke-linejoin="round"/>
+  <g id="kids-premium-play" data-kids-premium-art="v1" data-kids-feel-good-art-v2="speech-bubble-icon" data-collection="kids-tableware">
+    <g transform="translate(16 36) scale(0.28)">
+      
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#c2410c" opacity="0.12"/>
+    <ellipse cx="120" cy="112" rx="42" ry="12" fill="#ffffff" stroke="#e8590c" stroke-width="2.5"/>
+    <path d="M168 104v28" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+    <rect x="176" y="96" width="36" height="28" rx="8" fill="#bae6fd" stroke="#e8590c" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- kids-feel-good-art-v2 -->
+  <!-- kids-feel-good-icon-v2 -->
+</svg>

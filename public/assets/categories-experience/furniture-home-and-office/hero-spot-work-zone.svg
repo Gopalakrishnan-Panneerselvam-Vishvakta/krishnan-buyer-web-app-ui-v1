@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-hidden="true">
+  
+  <defs>
+    <linearGradient id="spot-work-zone-room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="42%" stop-color="#eaeded"/>
+      <stop offset="100%" stop-color="#e7e5e4" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="spot-work-zone-wash" cx="0.72" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#eaeded" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="spot-work-zone-plank" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#b45309" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#spot-work-zone-room)"/>
+  
+  <g stroke="#b45309" stroke-width="1" opacity="0.04">
+    <path d="M96 0V450"/><path d="M192 0V450"/><path d="M288 0V450"/><path d="M384 0V450"/><path d="M480 0V450"/><path d="M576 0V450"/><path d="M672 0V450"/><path d="M768 0V450"/>
+    <path d="M0 96H800"/><path d="M0 192H800"/><path d="M0 288H800"/><path d="M0 384H800"/>
+  </g>
+  <g id="furniture-premium-vignette" data-furniture-premium-art="v1" data-furniture-feel-good-art-v2="room-band-spotlight" data-collection="work-zone">
+    <g transform="translate(180 72) scale(1.05)">
+      
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#92400e" opacity="0.12"/>
+    <rect x="48" y="88" width="160" height="12" rx="2" fill="#b45309" opacity="0.85"/>
+    <path d="M56 100v28M200 100v28" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M220 118V92a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v26" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <path d="M212 118h48v24h-48a6 6 0 0 1-6-6v-12a6 6 0 0 1 6-6z" fill="#b45309" opacity="0.8"/>
+    <path d="M228 142v16M244 142v16" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(0 418)">
+  <path d="M0 8h800" stroke="#92400e" stroke-width="5" opacity="0.35"/>
+  <path d="M0 24h800" stroke="#b45309" stroke-width="4" opacity="0.45"/></g>
+  <!-- furniture-feel-good-art-v2 -->
+</svg>

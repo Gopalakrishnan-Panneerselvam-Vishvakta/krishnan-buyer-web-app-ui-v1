@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-label="Outdoor and garden">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="170" y="300" width="60" height="80" rx="12" fill="#b45309"/>
+  <ellipse cx="200" cy="300" rx="40" ry="14" fill="#92400e"/>
+  <circle cx="200" cy="230" r="70" fill="#22c55e"/>
+  <circle cx="150" cy="250" r="40" fill="#4ade80"/>
+  <circle cx="250" cy="245" r="42" fill="#16a34a"/>
+  <circle cx="185" cy="195" r="32" fill="#86efac"/>
+</svg>

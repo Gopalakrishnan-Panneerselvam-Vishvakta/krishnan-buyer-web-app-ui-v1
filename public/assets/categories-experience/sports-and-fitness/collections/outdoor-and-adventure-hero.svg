@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Outdoor &amp; Adventure">
+  
+  <defs>
+    <linearGradient id="hero-outdoor-and-adventure-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-outdoor-and-adventure-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-outdoor-and-adventure-track)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-outdoor-and-adventure-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#ccfbf1" opacity="0.35"/>
+  <g transform="translate(0 512)">
+    <path d="M0 20h1440" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 40h1440" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-hero" data-collection="outdoor-and-adventure">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <path d="M70 176l60-96l44 70l30-44l46 70z" fill="#042f2e" opacity="0.85"/>
+    <path d="M130 80l18 28l-18 10l-16-12z" fill="#ffffff" opacity="0.9"/>
+    <circle cx="238" cy="72" r="18" fill="#a3e635"/>
+    <path d="M84 176h160" stroke="#a3e635" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

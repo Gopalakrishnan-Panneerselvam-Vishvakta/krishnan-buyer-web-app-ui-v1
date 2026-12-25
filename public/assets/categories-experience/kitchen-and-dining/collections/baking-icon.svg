@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Baking">
+  
+  <defs>
+    <linearGradient id="icon-baking-board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4227"/>
+      <stop offset="60%" stop-color="#14351f"/>
+      <stop offset="100%" stop-color="#0f2917"/>
+    </linearGradient>
+    <linearGradient id="icon-baking-fresh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="55%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#ecfccb"/>
+    </linearGradient>
+    <radialGradient id="icon-baking-chalkwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#bbf7d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#icon-baking-fresh)" rx="52"/>
+  <circle cx="196" cy="44" r="56" fill="url(#icon-baking-chalkwash)"/>
+  <circle cx="196" cy="44" r="12" fill="#facc15" opacity="0.75"/>
+  
+  <g id="kitchen-premium-market" data-kitchen-premium-art="v1" data-collection="baking">
+    <g transform="translate(20 32) scale(0.58)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#bbf7d0" opacity="0.5"/>
+    <rect x="76" y="112" width="112" height="48" rx="10" fill="#fefce8" stroke="#15803d" stroke-width="2"/>
+    <path d="M88 112v-14q22-16 44 0v14M132 112v-14q22-16 44 0v14" fill="#fff" stroke="#15803d" stroke-width="2"/>
+    <circle cx="110" cy="136" r="4" fill="#fb923c"/>
+    <circle cx="146" cy="140" r="4" fill="#ef4444"/>
+    <circle cx="168" cy="132" r="4" fill="#fb923c"/>
+    <path d="M216 90v52M216 90q-16 4-16 20t16 12M216 90q16 4 16 20t-16 12" fill="none" stroke="#14351f" stroke-width="3" stroke-linecap="round"/>
+    <path d="M204 158h24" stroke="#14351f" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- kitchen-feel-good-art-v2 -->
+</svg>

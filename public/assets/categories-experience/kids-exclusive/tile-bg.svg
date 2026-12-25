@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-hidden="true">
+  
+  <defs>
+    <linearGradient id="hub-tile-room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eaeded"/>
+      <stop offset="18%" stop-color="#ffedd5"/>
+      <stop offset="45%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="hub-tile-wash" cx="0.68" cy="0.32" r="0.55">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fffbeb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hub-tile-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.5" fill="#e8590c" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#hub-tile-room)"/>
+  <rect width="800" height="480" fill="url(#hub-tile-dots)"/>
+  <circle cx="640" cy="96" r="180" fill="url(#hub-tile-wash)" opacity="0.6"/>
+  <g transform="translate(0 444)">
+  <path d="M0 16h800" stroke="#c2410c" stroke-width="4" opacity="0.14"/>
+  <path d="M0 28h800" stroke="#e8590c" stroke-width="3" opacity="0.28"/></g>
+  <g id="kids-premium-play" data-kids-premium-art="v1" data-kids-feel-good-art-v2="hub-tile" data-collection="hub-tile">
+    <g transform="translate(120 88) scale(0.92)">
+  
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#c2410c" opacity="0.12"/>
+    <circle cx="120" cy="108" r="34" fill="#fed7aa" stroke="#e8590c" stroke-width="2.5"/>
+    <circle cx="108" cy="98" r="5" fill="#c2410c"/>
+    <circle cx="132" cy="98" r="5" fill="#c2410c"/>
+    <path d="M108 118q12 10 24 0" stroke="#c2410c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="210" cy="118" rx="28" ry="22" fill="#e0f2fe" stroke="#e8590c" stroke-width="2"/>
+  <g transform="translate(180 -8) scale(0.55)">
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#c2410c" opacity="0.12"/>
+    <rect x="92" y="108" width="24" height="24" rx="4" fill="#e8590c" opacity="0.85"/>
+    <rect x="120" y="92" width="24" height="40" rx="4" fill="#bae6fd" stroke="#e8590c" stroke-width="2"/>
+    <rect x="148" y="100" width="24" height="32" rx="4" fill="#fed7aa" stroke="#e8590c" stroke-width="2"/>
+    <circle cx="216" cy="108" r="16" fill="#ffffff" stroke="#e8590c" stroke-width="2"/></g></g>
+  </g>
+  <!-- kids-feel-good-art-v2 -->
+  <!-- kids-feel-good-tile-v2 -->
+</svg>

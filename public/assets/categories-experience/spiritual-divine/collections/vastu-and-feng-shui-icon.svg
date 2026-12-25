@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Vastu &amp; Feng Shui">
+  
+  <defs>
+    <linearGradient id="icon-vastu-and-feng-shui-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="icon-vastu-and-feng-shui-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-vastu-and-feng-shui-dawnsky)"/>
+  <path d="M24 132 L24 52 Q140 8 256 52 L256 132 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+  <path d="M36 124 L36 58 Q140 22 244 58 L244 124 Z" fill="#fffbf5" stroke="#b45309" stroke-width="2.5" opacity="0.92"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="toran-seal-icon" data-spiritual-feel-good-icon="spiritual-feel-good-icon-v2" data-collection="vastu-and-feng-shui">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <path d="M160 58l58 100H102z" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M160 84l38 66h-76z" fill="#ffedd5"/>
+    <circle cx="160" cy="128" r="14" fill="#f59e0b"/>
+    <path d="M92 172h136" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="238" cy="86" r="18" fill="none" stroke="#b45309" stroke-width="3"/>
+    <path d="M238 68v36M220 86h36" stroke="#b45309" stroke-width="2.4"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-icon-v2 -->
+</svg>

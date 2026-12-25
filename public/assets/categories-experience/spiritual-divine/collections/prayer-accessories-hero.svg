@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Prayer Accessories">
+  
+  <defs>
+    <linearGradient id="hero-prayer-accessories-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="hero-prayer-accessories-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-prayer-accessories-dawnsky)"/>
+  <ellipse cx="1160" cy="120" rx="440" ry="220" fill="url(#hero-prayer-accessories-halo)" opacity="0.65"/>
+  <path d="M846.8 460V250a190 190 0 0 1 380 0V460" fill="none" stroke="#b45309" stroke-width="5"/>
+  
+    <ellipse cx="90" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="90" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M90 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="90" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="240" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="240" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M240 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="240" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="390" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="390" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M390 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="390" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="540" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="540" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M540 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="540" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="690" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="690" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M690 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="690" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="840" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="840" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M840 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="840" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="990" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="990" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M990 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="990" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1140" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1140" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1140 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1140" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1290" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1290" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1290 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1290" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1440" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1440" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1440 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1440" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="collection-chapter-hero" data-collection="prayer-accessories">
+    <g transform="translate(780 90) scale(1.35)">
+      
+    <circle cx="150" cy="118" r="56" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="1 14" stroke-linecap="round"/>
+    <circle cx="150" cy="178" r="10" fill="#c2410c"/>
+    <path d="M150 188q-4 12 0 20q4-8 0-20z" fill="#f59e0b"/>
+    <rect x="216" y="96" width="56" height="72" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2.6"/>
+    <path d="M226 112h36M226 126h36M226 140h28" stroke="#b45309" stroke-width="2.6" opacity="0.75"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+</svg>

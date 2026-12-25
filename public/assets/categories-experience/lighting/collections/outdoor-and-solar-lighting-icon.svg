@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Outdoor &amp; Solar Lighting">
+  
+  <defs>
+    <linearGradient id="icon-outdoor-and-solar-lighting-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="icon-outdoor-and-solar-lighting-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-outdoor-and-solar-lighting-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-outdoor-and-solar-lighting-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M16 88 Q120 16 224 88 V264 H16 Z" fill="url(#icon-outdoor-and-solar-lighting-room)"/>
+  <circle cx="196" cy="52" r="52" fill="url(#icon-outdoor-and-solar-lighting-edge)" opacity="0.8"/>
+  
+    <circle cx="196" cy="52" r="32" fill="url(#icon-outdoor-and-solar-lighting-pool)"/>
+    <circle cx="196" cy="52" r="10" fill="#fbbf24"/>
+    <circle cx="196" cy="52" r="4.2" fill="#ffffff"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="lantern-arch-icon" data-collection="outdoor-and-solar-lighting">
+    <g transform="translate(18 36) scale(0.58)">
+      
+    <path d="M60 198h200" stroke="#78716c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M110 198V70" stroke="#94a3b8" stroke-width="5"/>
+    <path d="M92 70h36l-6-22h-24z" fill="#fffdf7" stroke="#fbbf24" stroke-width="3"/>
+    
+    <circle cx="110" cy="62" r="27.2" fill="url(#icon-outdoor-and-solar-lighting-pool)"/>
+    <circle cx="110" cy="62" r="8" fill="#fbbf24"/>
+    <circle cx="110" cy="62" r="3.6" fill="#ffffff"/>
+    <rect x="186" y="150" width="18" height="48" rx="3" fill="#94a3b8"/>
+    <path d="M180 150h30l-4-14h-22z" fill="#fffdf7" stroke="#fde68a" stroke-width="2.6"/>
+    
+    <circle cx="195" cy="144" r="20.4" fill="url(#icon-outdoor-and-solar-lighting-pool)"/>
+    <circle cx="195" cy="144" r="6" fill="#fbbf24"/>
+    <circle cx="195" cy="144" r="2.7" fill="#ffffff"/>
+    <rect x="182" y="118" width="26" height="10" rx="2" fill="#fde68a" opacity="0.8" transform="rotate(-18 195 123)"/>
+    <path d="M238 174q14-4 18 8" stroke="#fde68a" stroke-width="2.4" fill="none" opacity="0.6"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-icon-v2 -->
+</svg>

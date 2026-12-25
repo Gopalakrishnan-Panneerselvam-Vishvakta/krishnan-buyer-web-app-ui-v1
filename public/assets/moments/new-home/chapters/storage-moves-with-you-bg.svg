@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#e0f2fe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <circle cx="472" cy="176" r="140" fill="#0284c7" opacity="0.06"/>
+  <circle cx="472" cy="176" r="140" fill="none" stroke="#0284c7" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="472" cy="176" r="172" fill="none" stroke="#0284c7" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M96 296 L620 296" stroke="#0284c7" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M40 310 L600 310" stroke="#0284c7" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M604 0 L640 0 L640 36 Z" fill="#0284c7" opacity="0.16"/>
+  
+    <g transform="translate(26 24)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" opacity="0.6">
+      <path d="M0 8 L34 8 M0 20 L34 20 M0 32 L34 32"/>
+      <path d="M4 8 L4 2 M30 8 L30 2"/>
+    </g>
+  <g transform="translate(352 76)" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <rect x="48" y="52" width="144" height="120" rx="8"/>
+    <path d="M48 112 L192 112 M120 52 L120 172" stroke-width="2"/>
+    <path d="M64 92 L64 72 M74 92 L74 76 M84 92 L84 70" stroke-width="3"/>
+    <circle cx="156" cy="84" r="10"/>
+    <rect x="136" y="128" width="36" height="28" rx="4" fill="#e0f2fe" stroke-width="2"/>
+    <path d="M76 152 Q84 136 92 152" stroke-width="2"/>
+    <path d="M60 172 L60 182 M180 172 L180 182" stroke-width="2"/>
+  </g>
+  <!-- P3.2 chapter motif: storage-moves-with-you → shelves (category) -->
+</svg>

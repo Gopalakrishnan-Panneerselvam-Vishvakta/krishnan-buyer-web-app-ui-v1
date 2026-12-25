@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Decorative Lighting">
+  
+  <defs>
+    <linearGradient id="icon-decorative-lighting-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="icon-decorative-lighting-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-decorative-lighting-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-decorative-lighting-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M16 88 Q120 16 224 88 V264 H16 Z" fill="url(#icon-decorative-lighting-room)"/>
+  <circle cx="196" cy="52" r="52" fill="url(#icon-decorative-lighting-edge)" opacity="0.8"/>
+  
+    <circle cx="196" cy="52" r="32" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="196" cy="52" r="10" fill="#fbbf24"/>
+    <circle cx="196" cy="52" r="4.2" fill="#ffffff"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="lantern-arch-icon" data-collection="decorative-lighting">
+    <g transform="translate(18 36) scale(0.58)">
+      
+    <path d="M56 60q104 64 208 0" fill="none" stroke="#94a3b8" stroke-width="2.6"/>
+    
+    <circle cx="92" cy="76" r="20.4" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="92" cy="76" r="6" fill="#fbbf24"/>
+    <circle cx="92" cy="76" r="2.7" fill="#ffffff"/>
+    <circle cx="136" cy="90" r="20.4" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="136" cy="90" r="6" fill="#fbbf24"/>
+    <circle cx="136" cy="90" r="2.7" fill="#ffffff"/>
+    <circle cx="184" cy="90" r="20.4" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="184" cy="90" r="6" fill="#fbbf24"/>
+    <circle cx="184" cy="90" r="2.7" fill="#ffffff"/>
+    <circle cx="228" cy="76" r="20.4" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="228" cy="76" r="6" fill="#fbbf24"/>
+    <circle cx="228" cy="76" r="2.7" fill="#ffffff"/>
+    <path d="M120 152h32v34a16 16 0 0 1-32 0z" fill="#fffdf7" stroke="#fbbf24" stroke-width="2.6"/>
+    
+    <circle cx="136" cy="168" r="23.8" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="136" cy="168" r="7" fill="#fbbf24"/>
+    <circle cx="136" cy="168" r="3.15" fill="#ffffff"/>
+    <path d="M126 152l10-12l10 12" fill="none" stroke="#78716c" stroke-width="2.6"/>
+    <path d="M188 148h36v44h-36z" fill="#fffdf7" stroke="#fde68a" stroke-width="2.6"/>
+    <path d="M188 148l18-14l18 14" fill="none" stroke="#fde68a" stroke-width="2.6"/>
+    
+    <circle cx="206" cy="170" r="23.8" fill="url(#icon-decorative-lighting-pool)"/>
+    <circle cx="206" cy="170" r="7" fill="#fbbf24"/>
+    <circle cx="206" cy="170" r="3.15" fill="#ffffff"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-icon-v2 -->
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-label="Cool the room">
+  
+  <defs>
+    <linearGradient id="spot-cool-the-room-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="spot-cool-the-room-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="420" fill="url(#spot-cool-the-room-utility)"/>
+  <circle cx="288" cy="72" r="96" fill="url(#spot-cool-the-room-wash)" opacity="0.7"/>
+  <rect x="0" y="0" width="14" height="420" fill="#16a34a"/>
+  <rect x="14" y="0" width="8" height="420" fill="#eab308"/>
+  <rect x="22" y="0" width="8" height="420" fill="#f97316"/>
+  <rect x="30" y="24" width="312" height="372" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="3" opacity="0.92"/>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="spec-sheet-spotlight" data-collection="cool-the-room">
+    <g transform="translate(48 72) scale(0.88)">
+      
+    <rect x="76" y="80" width="120" height="44" rx="10" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M88 108h96" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M100 132q10 10 0 22M136 132q10 10 0 22M172 132q10 10 0 22" stroke="#3b82f6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="216" y="72" width="40" height="104" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M224 88h24M224 100h24" stroke="#1d4ed8" stroke-width="2.6"/>
+    <circle cx="236" cy="140" r="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.6"/>
+    <rect x="66" y="182" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+</svg>

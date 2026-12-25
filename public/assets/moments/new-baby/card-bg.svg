@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#fce7f3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <rect width="800" height="360" fill="url(#grid)"/>
+  <circle cx="672" cy="140" r="150" fill="none" stroke="#ec4899" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="672" cy="140" r="112" fill="#ec4899" opacity="0.05"/>
+  <path d="M0 332 L800 332" stroke="#ec4899" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M0 344 L800 344" stroke="#ec4899" stroke-opacity="0.08" stroke-width="1"/>
+  <path d="M760 0 L800 0 L800 40 Z" fill="#ec4899" opacity="0.16"/>
+  
+    <g transform="translate(540 56)" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M36 150 L36 216 M188 150 L188 216" />
+      <path d="M28 150 L196 150" />
+      <path d="M36 150 C36 116 72 96 112 96 C152 96 188 116 188 150" fill="#fce7f3" />
+      <path d="M52 150 L52 216 M84 150 L84 216 M116 150 L116 216 M148 150 L148 216 M172 150 L172 216" stroke-width="1.5" opacity="0.5" />
+      <path d="M112 96 L112 60" stroke-width="2" />
+      <path d="M112 60 L86 60 M112 60 L138 60" stroke-width="2" opacity="0.7" />
+      <path d="M86 60 L86 72 M138 60 L138 76" stroke-width="2" opacity="0.7" />
+      <path d="M82 78 L90 78 M134 82 L142 82" stroke-width="3" opacity="0.85" />
+    </g>
+  <!-- P3.1 enterprise art: new-baby -->
+</svg>

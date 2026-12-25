@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Chandeliers">
+  
+  <defs>
+    <linearGradient id="hero-chandeliers-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="hero-chandeliers-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-chandeliers-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-chandeliers-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-chandeliers-room)"/>
+  <circle cx="1180" cy="90" r="210" fill="url(#hero-chandeliers-edge)" opacity="0.75"/>
+  <ellipse cx="420" cy="500" rx="320" ry="56" fill="url(#hero-chandeliers-floorpool)"/>
+  
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="collection-vignette" data-collection="chandeliers">
+    <g transform="translate(780 130) scale(1.35)">
+      
+    <path d="M160 20v34" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M160 54q-64 8-76 52M160 54q64 8 76 52M160 54q-28 12-30 54M160 54q28 12 30 54" fill="none" stroke="#78716c" stroke-width="4" stroke-linecap="round"/>
+    
+    <circle cx="84" cy="112" r="30.599999999999998" fill="url(#hero-chandeliers-pool)"/>
+    <circle cx="84" cy="112" r="9" fill="#fbbf24"/>
+    <circle cx="84" cy="112" r="4.05" fill="#ffffff"/>
+    <circle cx="130" cy="114" r="30.599999999999998" fill="url(#hero-chandeliers-pool)"/>
+    <circle cx="130" cy="114" r="9" fill="#fbbf24"/>
+    <circle cx="130" cy="114" r="4.05" fill="#ffffff"/>
+    <circle cx="190" cy="114" r="30.599999999999998" fill="url(#hero-chandeliers-pool)"/>
+    <circle cx="190" cy="114" r="9" fill="#fbbf24"/>
+    <circle cx="190" cy="114" r="4.05" fill="#ffffff"/>
+    <circle cx="236" cy="112" r="30.599999999999998" fill="url(#hero-chandeliers-pool)"/>
+    <circle cx="236" cy="112" r="9" fill="#fbbf24"/>
+    <circle cx="236" cy="112" r="4.05" fill="#ffffff"/>
+    <circle cx="160" cy="58" r="7" fill="#78716c"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#f2f8fd"/>
+      <stop offset="100%" stop-color="#e3eff9"/>
+    </linearGradient>
+    
+    <pattern id="hdrGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="560" fill="url(#bg)"/>
+  <rect width="1440" height="560" fill="url(#hdrGrid)"/>
+  <g fill="none" stroke="#0a5aa8" stroke-opacity="0.1" stroke-width="1.5">
+    <circle cx="1210" cy="120" r="200"/>
+    <circle cx="1210" cy="120" r="260"/>
+    <circle cx="1210" cy="120" r="320"/>
+  </g>
+  <circle cx="1210" cy="120" r="150" fill="#0a5aa8" opacity="0.05"/>
+  <circle cx="140" cy="470" r="130" fill="#27bdbb" opacity="0.06"/>
+  <path d="M0 508 L1440 508" stroke="#0a5aa8" stroke-opacity="0.12" stroke-width="1.5"/>
+  <path d="M0 522 L1440 522" stroke="#27bdbb" stroke-opacity="0.18" stroke-width="1.5"/>
+  <!-- categories header background (enterprise blueprint) -->
+</svg>

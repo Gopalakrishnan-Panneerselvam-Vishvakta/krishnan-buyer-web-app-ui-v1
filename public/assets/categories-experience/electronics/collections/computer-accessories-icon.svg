@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Computer Accessories">
+  
+  <defs>
+    <linearGradient id="icon-computer-accessories-desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="48%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+    <linearGradient id="icon-computer-accessories-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="icon-computer-accessories-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-computer-accessories-desk)"/>
+  <rect x="56" y="24" width="168" height="112" rx="16" fill="#f0f9ff" stroke="#0284c7" stroke-width="3"/>
+  <circle cx="206" cy="40" r="8" fill="#0284c7" opacity="0.92"/>
+  <circle cx="206" cy="40" r="14" fill="#67e8f9" opacity="0.22"/>
+  <g id="electronics-premium-pulse" data-electronics-premium-art="v1" data-electronics-feel-good-art-v2="signal-node-icon" data-collection="computer-accessories">
+    <g transform="translate(72 28) scale(0.42)">
+      
+    <rect x="64" y="120" width="140" height="44" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="2.6"/>
+    <g stroke="#155e75" stroke-width="2">
+      <path d="M76 132h116M76 142h116M76 152h96"/>
+    </g>
+    <rect x="224" y="118" width="40" height="58" rx="18" fill="#f0f9ff" stroke="#67e8f9" stroke-width="2.6"/>
+    <path d="M244 128v14" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M92 92h80" stroke="#155e75" stroke-width="3"/>
+    <circle cx="92" cy="92" r="4" fill="#67e8f9"/>
+    <circle cx="172" cy="92" r="4" fill="#0284c7"/>
+    <path d="M172 92q34 0 44 26" fill="none" stroke="#155e75" stroke-width="3"/>
+    </g>
+  </g>
+  <!-- electronics-feel-good-art-v2 -->
+  <!-- electronics-feel-good-icon-v2 -->
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Strip &amp; Cabinet Lighting">
+  
+  <defs>
+    <linearGradient id="icon-strip-and-cabinet-lighting-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="icon-strip-and-cabinet-lighting-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-strip-and-cabinet-lighting-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="icon-strip-and-cabinet-lighting-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M16 88 Q120 16 224 88 V264 H16 Z" fill="url(#icon-strip-and-cabinet-lighting-room)"/>
+  <circle cx="196" cy="52" r="52" fill="url(#icon-strip-and-cabinet-lighting-edge)" opacity="0.8"/>
+  
+    <circle cx="196" cy="52" r="32" fill="url(#icon-strip-and-cabinet-lighting-pool)"/>
+    <circle cx="196" cy="52" r="10" fill="#fbbf24"/>
+    <circle cx="196" cy="52" r="4.2" fill="#ffffff"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="lantern-arch-icon" data-collection="strip-and-cabinet-lighting">
+    <g transform="translate(18 36) scale(0.58)">
+      
+    <path d="M70 66h180v14H70z" fill="#fffdf7" stroke="#94a3b8" stroke-width="2.4"/>
+    <path d="M78 86h164" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+    <path d="M78 92q82 30 164 0v10q-82 26-164 0z" fill="url(#icon-strip-and-cabinet-lighting-pool)"/>
+    <path d="M70 140h180v14H70z" fill="#fffdf7" stroke="#94a3b8" stroke-width="2.4"/>
+    <path d="M78 160h164" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M78 166q82 26 164 0v10q-82 22-164 0z" fill="url(#icon-strip-and-cabinet-lighting-pool)" opacity="0.8"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-icon-v2 -->
+</svg>

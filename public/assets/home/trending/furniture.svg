@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-label="Furniture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="80" y="240" width="240" height="90" rx="22" fill="#0f766e"/>
+  <rect x="95" y="195" width="90" height="60" rx="18" fill="#14b8a6"/>
+  <rect x="215" y="195" width="90" height="60" rx="18" fill="#14b8a6"/>
+  <rect x="110" y="210" width="40" height="35" rx="8" fill="#f472b6"/>
+  <rect x="240" y="210" width="40" height="35" rx="8" fill="#fbbf24"/>
+  <rect x="95" y="325" width="20" height="35" rx="4" fill="#115e59"/>
+  <rect x="285" y="325" width="20" height="35" rx="4" fill="#115e59"/>
+</svg>

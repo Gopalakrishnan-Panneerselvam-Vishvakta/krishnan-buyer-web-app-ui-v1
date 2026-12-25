@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="USB-C Hub">
+  <defs>
+    <linearGradient id="hubBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#hubBg)"/>
+  <ellipse cx="400" cy="520" rx="200" ry="56" fill="#94a3b8" opacity="0.28"/>
+  <rect x="220" y="360" width="360" height="120" rx="28" fill="#1e293b"/>
+  <rect x="250" y="395" width="40" height="22" rx="6" fill="#27bdbb"/>
+  <rect x="310" y="395" width="40" height="22" rx="6" fill="#27bdbb"/>
+  <rect x="370" y="395" width="40" height="22" rx="6" fill="#27bdbb"/>
+  <rect x="430" y="395" width="40" height="22" rx="6" fill="#27bdbb"/>
+  <rect x="490" y="395" width="40" height="22" rx="6" fill="#27bdbb"/>
+  <rect x="370" y="480" width="60" height="24" rx="8" fill="#475569"/>
+  <path d="M400 504 L400 580" stroke="#64748b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M340 580 Q400 640 460 580" fill="none" stroke="#0a5aa8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="340" cy="580" r="14" fill="#0a5aa8"/>
+  <circle cx="460" cy="580" r="14" fill="#0a5aa8"/>
+</svg>

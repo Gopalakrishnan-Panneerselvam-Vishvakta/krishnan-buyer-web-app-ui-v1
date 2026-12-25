@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Personal Care Appliances">
+  
+  <defs>
+    <linearGradient id="hero-personal-care-appliances-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-personal-care-appliances-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-personal-care-appliances-utility)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-personal-care-appliances-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#eff6ff" opacity="0.35"/>
+  
+  <g stroke="#1d4ed8" stroke-width="1" opacity="0.04">
+    <path d="M88 0V560"/><path d="M176 0V560"/><path d="M264 0V560"/><path d="M352 0V560"/><path d="M440 0V560"/><path d="M528 0V560"/><path d="M616 0V560"/><path d="M704 0V560"/><path d="M792 0V560"/><path d="M880 0V560"/><path d="M968 0V560"/><path d="M1056 0V560"/><path d="M1144 0V560"/><path d="M1232 0V560"/><path d="M1320 0V560"/><path d="M1408 0V560"/>
+    <path d="M0 88H1440"/><path d="M0 176H1440"/><path d="M0 264H1440"/><path d="M0 352H1440"/><path d="M0 440H1440"/><path d="M0 528H1440"/>
+  </g>
+  <g transform="translate(0 512)">
+  <path d="M0 20h1440" stroke="#cbd5e1" stroke-width="5"/>
+  <path d="M0 40h1440" stroke="#1d4ed8" stroke-width="4" opacity="0.55"/></g>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="collection-chapter-hero" data-collection="personal-care-appliances">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <path d="M96 84h44v56q0 14-14 14h-16q-14 0-14-14z" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M104 84v-14h28v14" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M104 108h28" stroke="#3b82f6" stroke-width="2.6"/>
+    <path d="M118 154v22" stroke="#475569" stroke-width="4"/>
+    <path d="M172 92q34-18 60 6q-8 30-42 26l-8 46" fill="none" stroke="#475569" stroke-width="4"/>
+    <path d="M182 100q22-10 38 4" stroke="#3b82f6" stroke-width="3" fill="none"/>
+    <circle cx="230" cy="170" r="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"/>
+    <rect x="69" y="186" width="190" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+</svg>

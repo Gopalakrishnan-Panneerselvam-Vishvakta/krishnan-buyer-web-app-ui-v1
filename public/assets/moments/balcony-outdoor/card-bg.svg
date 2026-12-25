@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#dcfce7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <rect width="800" height="360" fill="url(#grid)"/>
+  <circle cx="672" cy="140" r="150" fill="none" stroke="#15803d" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="672" cy="140" r="112" fill="#15803d" opacity="0.05"/>
+  <path d="M0 332 L800 332" stroke="#15803d" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M0 344 L800 344" stroke="#15803d" stroke-opacity="0.08" stroke-width="1"/>
+  <path d="M760 0 L800 0 L800 40 Z" fill="#15803d" opacity="0.16"/>
+  
+    <g transform="translate(534 56)" fill="none" stroke="#15803d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="196" cy="70" r="30" fill="#dcfce7" />
+      <path d="M196 26 L196 34 M240 70 L232 70 M228 38 L222 44 M228 102 L222 96" stroke-width="2" opacity="0.6" />
+      <path d="M20 148 L212 148 M20 148 L20 216 M68 148 L68 216 M116 148 L116 216 M164 148 L164 216 M212 148 L212 216" />
+      <path d="M12 216 L222 216" />
+      <path d="M52 148 C52 116 76 102 96 106 C96 130 80 146 52 148 Z" fill="#dcfce7" stroke-width="2" />
+      <path d="M64 132 L64 148" stroke-width="2" opacity="0.7" />
+    </g>
+  <!-- P3.1 enterprise art: balcony-outdoor -->
+</svg>

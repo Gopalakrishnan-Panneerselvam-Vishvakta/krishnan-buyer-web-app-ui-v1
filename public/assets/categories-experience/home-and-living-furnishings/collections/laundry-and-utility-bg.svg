@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Laundry &amp; Utility">
+  
+  <defs>
+    <linearGradient id="tile-day" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="46%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f6f1e7"/>
+    </linearGradient>
+    <radialGradient id="tile-sunwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#fef9c3" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#fef9c3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile-wave-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccfbf1"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+    <linearGradient id="tile-wave-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7fdf8"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-day)"/>
+  <circle cx="660" cy="70" r="120" fill="url(#tile-sunwash)"/>
+  <circle cx="660" cy="70" r="26" fill="#fde68a" opacity="0.8"/>
+  
+  <path d="M0 362q128 -36 272 -8t240 -2q144 18 288 -18V480H0z" fill="url(#tile-wave-b)" opacity="0.9"/>
+  <path d="M0 406q160 -30 336 -2t256 0q96 10 208 -14V480H0z" fill="url(#tile-wave-a)"/>
+  <path d="M0 444q192 -22 400 0t400 -6V480H0z" fill="#0f766e" opacity="0.16"/>
+  <path d="M0 388q160 -26 352 -4" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 8" opacity="0.5"/>
+  
+  <g id="living-premium-linen" data-living-premium-art="v1" data-collection="laundry-and-utility">
+    <g transform="translate(190 120) scale(1.1)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#99f6e4" opacity="0.5"/>
+    <path d="M88 96h76l-10 66H98z" fill="#f6f1e7" stroke="#0f766e" stroke-width="2"/>
+    <path d="M94 108h64M96 122h60M98 136h56" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 5" opacity="0.7"/>
+    <path d="M106 96q20-18 40 0" fill="none" stroke="#0f766e" stroke-width="2"/>
+    <path d="M186 76h56M186 76v86M242 76v86" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M186 104h56M186 132h56" stroke="#0f766e" stroke-width="2"/>
+    <rect x="196" y="84" width="16" height="20" rx="3" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+    <rect x="220" y="112" width="16" height="20" rx="3" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#0f766e" opacity="0.8"/>
+  <!-- living-feel-good-art-v2 -->
+  <!-- living-feel-good-tile-v2 -->
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#eef2ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <rect width="800" height="360" fill="url(#grid)"/>
+  <circle cx="672" cy="140" r="150" fill="none" stroke="#4f46e5" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="672" cy="140" r="112" fill="#4f46e5" opacity="0.05"/>
+  <path d="M0 332 L800 332" stroke="#4f46e5" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M0 344 L800 344" stroke="#4f46e5" stroke-opacity="0.08" stroke-width="1"/>
+  <path d="M760 0 L800 0 L800 40 Z" fill="#4f46e5" opacity="0.16"/>
+  
+    <g transform="translate(532 66)" fill="none" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="30" y="40" width="164" height="102" rx="8" />
+      <rect x="42" y="52" width="140" height="78" rx="4" fill="#eef2ff" />
+      <path d="M112 142 L112 168 M76 168 L148 168" />
+      <path d="M20 196 L216 196" />
+      <path d="M226 120 Q246 108 244 84 Q262 96 258 122 Z" fill="#eef2ff" stroke-width="2" />
+      <path d="M54 74 L104 74 M54 90 L128 90 M54 106 L92 106" stroke-width="2" opacity="0.5" />
+    </g>
+  <!-- P3.1 enterprise art: wfh -->
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Large Appliances">
+  
+  <defs>
+    <linearGradient id="tile-large-appliances-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="tile-large-appliances-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-large-appliances-utility)"/>
+  <circle cx="640" cy="80" r="160" fill="url(#tile-large-appliances-wash)" opacity="0.55"/>
+  
+  <g stroke="#1d4ed8" stroke-width="1" opacity="0.04">
+    <path d="M88 0V480"/><path d="M176 0V480"/><path d="M264 0V480"/><path d="M352 0V480"/><path d="M440 0V480"/><path d="M528 0V480"/><path d="M616 0V480"/><path d="M704 0V480"/><path d="M792 0V480"/>
+    <path d="M0 88H800"/><path d="M0 176H800"/><path d="M0 264H800"/><path d="M0 352H800"/><path d="M0 440H800"/>
+  </g>
+  <g transform="translate(0 444)">
+  <path d="M0 8h800" stroke="#cbd5e1" stroke-width="5"/>
+  <path d="M0 28h800" stroke="#1d4ed8" stroke-width="4" opacity="0.55"/></g>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="collection-chapter-tile" data-collection="large-appliances">
+    <g transform="translate(180 70) scale(1.2)">
+      
+    <rect x="86" y="52" width="70" height="128" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M86 100h70" stroke="#475569" stroke-width="3"/>
+    <path d="M144 76v14M144 116v20" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+    <rect x="176" y="72" width="66" height="108" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <circle cx="209" cy="126" r="26" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <circle cx="209" cy="126" r="12" fill="none" stroke="#3b82f6" stroke-width="2.6"/>
+    <path d="M186 88h20" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <rect x="64" y="184" width="200" height="12" rx="4" fill="#cbd5e1"/>
+    </g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-tile-v2 -->
+</svg>

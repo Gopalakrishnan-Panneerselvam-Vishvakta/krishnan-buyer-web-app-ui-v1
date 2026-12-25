@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Decorative Lighting">
+  
+  <defs>
+    <linearGradient id="hero-decorative-lighting-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="hero-decorative-lighting-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-decorative-lighting-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-decorative-lighting-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-decorative-lighting-room)"/>
+  <circle cx="1180" cy="90" r="210" fill="url(#hero-decorative-lighting-edge)" opacity="0.75"/>
+  <ellipse cx="420" cy="500" rx="320" ry="56" fill="url(#hero-decorative-lighting-floorpool)"/>
+  
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="collection-vignette" data-collection="decorative-lighting">
+    <g transform="translate(780 130) scale(1.35)">
+      
+    <path d="M56 60q104 64 208 0" fill="none" stroke="#94a3b8" stroke-width="2.6"/>
+    
+    <circle cx="92" cy="76" r="20.4" fill="url(#hero-decorative-lighting-pool)"/>
+    <circle cx="92" cy="76" r="6" fill="#fbbf24"/>
+    <circle cx="92" cy="76" r="2.7" fill="#ffffff"/>
+    <circle cx="136" cy="90" r="20.4" fill="url(#hero-decorative-lighting-pool)"/>
+    <circle cx="136" cy="90" r="6" fill="#fbbf24"/>
+    <circle cx="136" cy="90" r="2.7" fill="#ffffff"/>
+    <circle cx="184" cy="90" r="20.4" fill="url(#hero-decorative-lighting-pool)"/>
+    <circle cx="184" cy="90" r="6" fill="#fbbf24"/>
+    <circle cx="184" cy="90" r="2.7" fill="#ffffff"/>
+    <circle cx="228" cy="76" r="20.4" fill="url(#hero-decorative-lighting-pool)"/>
+    <circle cx="228" cy="76" r="6" fill="#fbbf24"/>
+    <circle cx="228" cy="76" r="2.7" fill="#ffffff"/>
+    <path d="M120 152h32v34a16 16 0 0 1-32 0z" fill="#fffdf7" stroke="#fbbf24" stroke-width="2.6"/>
+    
+    <circle cx="136" cy="168" r="23.8" fill="url(#hero-decorative-lighting-pool)"/>
+    <circle cx="136" cy="168" r="7" fill="#fbbf24"/>
+    <circle cx="136" cy="168" r="3.15" fill="#ffffff"/>
+    <path d="M126 152l10-12l10 12" fill="none" stroke="#78716c" stroke-width="2.6"/>
+    <path d="M188 148h36v44h-36z" fill="#fffdf7" stroke="#fde68a" stroke-width="2.6"/>
+    <path d="M188 148l18-14l18 14" fill="none" stroke="#fde68a" stroke-width="2.6"/>
+    
+    <circle cx="206" cy="170" r="23.8" fill="url(#hero-decorative-lighting-pool)"/>
+    <circle cx="206" cy="170" r="7" fill="#fbbf24"/>
+    <circle cx="206" cy="170" r="3.15" fill="#ffffff"/>
+    </g>
+  </g>
+  <!-- lighting-feel-good-art-v2 -->
+</svg>

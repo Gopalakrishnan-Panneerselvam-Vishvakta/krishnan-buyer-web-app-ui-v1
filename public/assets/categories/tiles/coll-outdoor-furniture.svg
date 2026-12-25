@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Outdoor Furniture">
+<rect width="800" height="800" fill="#f7fee7"/>
+
+<rect x="388" y="200" width="24" height="300" rx="10" fill="#4d7c0f"/>
+<path d="M220 320 Q400 180 580 320 Z" fill="#65a30d"/>
+<rect x="230" y="440" width="340" height="26" rx="12" fill="#4d7c0f"/>
+<rect x="250" y="466" width="22" height="90" rx="8" fill="#3f6212"/>
+<rect x="528" y="466" width="22" height="90" rx="8" fill="#3f6212"/>
+<ellipse cx="400" cy="590" rx="220" ry="22" fill="#65a30d" opacity="0.25"/>
+
+</svg>

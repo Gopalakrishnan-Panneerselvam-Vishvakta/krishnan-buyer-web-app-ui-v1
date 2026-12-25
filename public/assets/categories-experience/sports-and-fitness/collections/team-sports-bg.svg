@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Team Sports">
+  
+  <defs>
+    <linearGradient id="tile-team-sports-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="tile-team-sports-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-team-sports-track)"/>
+  <circle cx="640" cy="80" r="160" fill="url(#tile-team-sports-wash)" opacity="0.55"/>
+  <g transform="translate(0 444)">
+    <path d="M0 8h800" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 28h800" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-tile" data-collection="team-sports">
+    <g transform="translate(180 70) scale(1.2)">
+      
+    <circle cx="120" cy="112" r="42" fill="#ffffff"/>
+    <path d="M120 78l14 10l-5 17h-18l-5-17z" fill="#042f2e"/>
+    <path d="M96 84l-10 16M144 84l10 16M100 146l8-14M140 146l-8-14" stroke="#042f2e" stroke-width="3"/>
+    <path d="M206 70v100M186 70h40M186 170h40" stroke="#a3e635" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="206" cy="120" r="14" fill="#fb7185"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+  <!-- sports-feel-good-tile-v2 -->
+</svg>

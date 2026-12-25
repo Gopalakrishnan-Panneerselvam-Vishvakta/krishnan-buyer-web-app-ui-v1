@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Racket Sports">
+  
+  <defs>
+    <linearGradient id="hero-racket-sports-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-racket-sports-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-racket-sports-track)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-racket-sports-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#ccfbf1" opacity="0.35"/>
+  <g transform="translate(0 512)">
+    <path d="M0 20h1440" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 40h1440" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-hero" data-collection="racket-sports">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <ellipse cx="118" cy="92" rx="34" ry="44" fill="none" stroke="#ffffff" stroke-width="7"/>
+    <path d="M104 76v32M118 72v40M132 76v32M96 92h44" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+    <path d="M118 136v42" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="206" cy="102" rx="28" ry="38" fill="none" stroke="#a3e635" stroke-width="6" transform="rotate(24 206 102)"/>
+    <path d="M190 138l-16 34" stroke="#a3e635" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="244" cy="66" r="10" fill="#fb7185"/>
+    <path d="M238 76l-10 16" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

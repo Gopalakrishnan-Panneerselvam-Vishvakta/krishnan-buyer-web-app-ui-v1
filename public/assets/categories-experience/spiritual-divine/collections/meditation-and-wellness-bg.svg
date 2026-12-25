@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Meditation &amp; Wellness">
+  
+  <defs>
+    <linearGradient id="tile-meditation-and-wellness-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="tile-meditation-and-wellness-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-meditation-and-wellness-dawnsky)"/>
+  <ellipse cx="400" cy="180" rx="330" ry="190" fill="url(#tile-meditation-and-wellness-halo)"/>
+  <path d="M220 440V220a180 180 0 0 1 360 0V440" fill="none" stroke="#b45309" stroke-width="5"/>
+  
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="collection-chapter-tile" data-collection="meditation-and-wellness">
+    <g transform="translate(180 110) scale(1.35)">
+      
+    <circle cx="160" cy="96" r="40" fill="#ffedd5"/>
+    <path d="M120 150q40-24 80 0v14q-40-18-80 0z" fill="#f59e0b" opacity="0.85"/>
+    <path d="M96 176h128" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    <path d="M226 130a26 26 0 1 0 26 26" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M258 130l-6 14l-14-4" fill="none" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="160" cy="96" r="10" fill="#c2410c"/>
+    </g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#c2410c" opacity="0.8"/>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-tile-v2 -->
+</svg>

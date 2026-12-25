@@ -1,0 +1,27 @@
+[Unit]
+Description=Eythal buyer web app (Next.js standalone)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=buyer-web
+Group=frontend
+WorkingDirectory=/opt/buyer-web/current
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+Environment=BUYER_APP_ENV=on-prem-dev
+Environment=NEXT_PUBLIC_BUYER_APP_ENV=on-prem-dev
+Environment=NEXT_PUBLIC_SITE_URL=https://buyer.dev.eythal.com
+Environment=NEXT_PUBLIC_CDN_BASE_URL=https://buyer.dev.eythal.com/public
+Environment=BUYER_API_BASE_URL=https://apigateway-web.dev.eythal.com
+Environment=LOG_LEVEL=info
+ExecStart=/opt/buyer-web/node/bin/node server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

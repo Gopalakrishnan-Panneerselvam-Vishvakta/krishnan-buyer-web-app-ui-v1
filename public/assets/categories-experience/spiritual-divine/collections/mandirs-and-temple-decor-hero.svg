@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Mandirs &amp; Temple Decor">
+  
+  <defs>
+    <linearGradient id="hero-mandirs-and-temple-decor-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="hero-mandirs-and-temple-decor-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-mandirs-and-temple-decor-dawnsky)"/>
+  <ellipse cx="1160" cy="120" rx="440" ry="220" fill="url(#hero-mandirs-and-temple-decor-halo)" opacity="0.65"/>
+  <path d="M846.8 460V250a190 190 0 0 1 380 0V460" fill="none" stroke="#b45309" stroke-width="5"/>
+  
+    <ellipse cx="90" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="90" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M90 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="90" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="240" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="240" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M240 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="240" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="390" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="390" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M390 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="390" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="540" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="540" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M540 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="540" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="690" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="690" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M690 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="690" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="840" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="840" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M840 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="840" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="990" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="990" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M990 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="990" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1140" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1140" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1140 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1140" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1290" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1290" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1290 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1290" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  
+    <ellipse cx="1440" cy="520" rx="15.2" ry="6.6499999999999995" fill="#b45309"/>
+    <ellipse cx="1440" cy="518.1" rx="10.45" ry="3.8" fill="#c2410c"/>
+    <path d="M1440 516.2q-4.75 -7.6 0 -15.2q4.75 7.6 0 15.2z" fill="#f59e0b"/>
+    <circle cx="1440" cy="507.65" r="2.8499999999999996" fill="#fde68a"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="collection-chapter-hero" data-collection="mandirs-and-temple-decor">
+    <g transform="translate(780 90) scale(1.35)">
+      
+    <path d="M160 42l44 34h-88z" fill="#c2410c"/>
+    <path d="M160 30v16" stroke="#b45309" stroke-width="4"/>
+    <circle cx="160" cy="30" r="5" fill="#f59e0b"/>
+    <rect x="112" y="76" width="96" height="86" rx="6" fill="#ffedd5" stroke="#b45309" stroke-width="3"/>
+    <path d="M136 162v-44q0-22 24-22t24 22v44" fill="#fffbf5" stroke="#c2410c" stroke-width="3"/>
+    <rect x="100" y="162" width="120" height="14" rx="6" fill="#b45309"/>
+    
+    <ellipse cx="120" cy="100" rx="11.2" ry="4.8999999999999995" fill="#b45309"/>
+    <ellipse cx="120" cy="98.6" rx="7.699999999999999" ry="2.8" fill="#c2410c"/>
+    <path d="M120 97.2q-3.5 -5.6 0 -11.2q3.5 5.6 0 11.2z" fill="#f59e0b"/>
+    <circle cx="120" cy="90.9" r="2.0999999999999996" fill="#fde68a"/>
+    <ellipse cx="200" cy="100" rx="11.2" ry="4.8999999999999995" fill="#b45309"/>
+    <ellipse cx="200" cy="98.6" rx="7.699999999999999" ry="2.8" fill="#c2410c"/>
+    <path d="M200 97.2q-3.5 -5.6 0 -11.2q3.5 5.6 0 11.2z" fill="#f59e0b"/>
+    <circle cx="200" cy="90.9" r="2.0999999999999996" fill="#fde68a"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+</svg>

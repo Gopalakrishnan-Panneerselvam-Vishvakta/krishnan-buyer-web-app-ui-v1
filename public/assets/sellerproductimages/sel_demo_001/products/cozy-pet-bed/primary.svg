@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Cozy Pet Bed">
+<rect width="800" height="800" fill="#fffbeb"/>
+
+<ellipse cx="400" cy="420" rx="220" ry="90" fill="#d97706"/>
+<ellipse cx="400" cy="360" rx="170" ry="110" fill="#d97706"/>
+<ellipse cx="400" cy="360" rx="110" ry="70" fill="#fde68a"/>
+<circle cx="300" cy="250" r="36" fill="#d97706"/>
+<circle cx="500" cy="250" r="36" fill="#d97706"/>
+
+</svg>

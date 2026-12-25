@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fce7f3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#db2777" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#db2777" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#db2777" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#db2777" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#db2777" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M64 120 C46 144 46 178 64 202 Q80 214 96 202 C114 178 114 144 96 120 L96 106 L64 106 Z" fill="#fce7f3"/>
+    <path d="M80 106 L80 76 M80 84 Q66 74 62 58 M80 84 Q94 74 98 58" stroke-width="2.5"/>
+    <circle cx="60" cy="52" r="5"/>
+    <circle cx="100" cy="52" r="5"/>
+    <rect x="152" y="60" width="82" height="104" rx="8"/>
+    <path d="M166 140 L192 106 L218 132" stroke-width="2.5" opacity="0.6"/>
+    <circle cx="212" cy="86" r="7" stroke-width="2"/>
+    <rect x="258" y="92" width="92" height="72" rx="8" fill="#fce7f3"/>
+    <path d="M272 148 Q304 112 336 148" stroke-width="2.5" opacity="0.6"/>
+    <path d="M36 224 L352 224" opacity="0.4"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Details that tell your story</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="314" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#db2777" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="294" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#db2777">D'DECOR</text>
+  </g>
+  <!-- sponsored dept banner: home-decor / D'Decor -->
+</svg>

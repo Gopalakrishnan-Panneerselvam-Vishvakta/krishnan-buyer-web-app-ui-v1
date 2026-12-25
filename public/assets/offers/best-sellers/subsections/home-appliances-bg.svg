@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Top in appliances">
+  <defs>
+    <pattern id="tg" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#d97706" stroke-opacity="0.08"/></pattern>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tbg)"/>
+  <rect width="800" height="480" fill="url(#tg)"/>
+  <rect x="48" y="48" width="704" height="8" rx="4" fill="#d97706" fill-opacity="0.35"/>
+  <text x="48" y="420" font-family="system-ui,sans-serif" font-size="22" font-weight="600" fill="#d97706">home-appliances</text>
+</svg>

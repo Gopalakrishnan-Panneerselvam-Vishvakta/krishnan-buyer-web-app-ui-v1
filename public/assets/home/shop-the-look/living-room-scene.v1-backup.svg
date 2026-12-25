@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Curated living room">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6d3d1"/>
+      <stop offset="100%" stop-color="#a8a29e"/>
+    </linearGradient>
+  </defs>
+  <!-- wall + floor -->
+  <rect width="1200" height="480" fill="url(#wall)"/>
+  <rect y="480" width="1200" height="195" fill="url(#floor)"/>
+  <!-- window -->
+  <rect x="820" y="80" width="220" height="200" rx="8" fill="#bae6fd" stroke="#0ea5e9" stroke-width="12"/>
+  <line x1="930" y1="80" x2="930" y2="280" stroke="#0ea5e9" stroke-width="8"/>
+  <line x1="820" y1="180" x2="1040" y2="180" stroke="#0ea5e9" stroke-width="8"/>
+  <!-- rug -->
+  <ellipse cx="520" cy="560" rx="320" ry="70" fill="#fda4af" opacity="0.55"/>
+  <ellipse cx="520" cy="555" rx="280" ry="55" fill="#fb7185" opacity="0.35"/>
+  <!-- sofa -->
+  <rect x="280" y="360" width="420" height="110" rx="28" fill="#0d9488"/>
+  <rect x="300" y="310" width="150" height="70" rx="22" fill="#14b8a6"/>
+  <rect x="530" y="310" width="150" height="70" rx="22" fill="#14b8a6"/>
+  <rect x="295" y="465" width="22" height="45" rx="6" fill="#0f766e"/>
+  <rect x="663" y="465" width="22" height="45" rx="6" fill="#0f766e"/>
+  <!-- cushions -->
+  <rect x="340" y="335" width="55" height="45" rx="12" fill="#f472b6"/>
+  <rect x="585" y="335" width="55" height="45" rx="12" fill="#fbbf24"/>
+  <!-- coffee table -->
+  <rect x="430" y="430" width="160" height="22" rx="8" fill="#92400e"/>
+  <rect x="445" y="452" width="18" height="55" rx="5" fill="#78350f"/>
+  <rect x="557" y="452" width="18" height="55" rx="5" fill="#78350f"/>
+  <circle cx="510" cy="420" r="18" fill="#fde68a"/>
+  <!-- floor lamp -->
+  <rect x="150" y="200" width="16" height="280" rx="6" fill="#854d0e"/>
+  <path d="M90 200 Q158 300 226 200 Z" fill="#fbbf24"/>
+  <rect x="138" y="475" width="40" height="14" rx="6" fill="#713f12"/>
+  <!-- plant -->
+  <rect x="980" y="400" width="28" height="90" rx="10" fill="#b45309"/>
+  <circle cx="994" cy="370" r="55" fill="#22c55e"/>
+  <circle cx="950" cy="385" r="35" fill="#4ade80"/>
+  <circle cx="1035" cy="350" r="38" fill="#16a34a"/>
+  <!-- wall art -->
+  <rect x="120" y="120" width="140" height="100" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="8"/>
+  <circle cx="190" cy="170" r="28" fill="#fda4af"/>
+  <rect x="155" y="195" width="70" height="12" rx="4" fill="#e2e8f0"/>
+  <!-- shelf + spiritual diya -->
+  <rect x="620" y="140" width="120" height="14" rx="4" fill="#a8a29e"/>
+  <ellipse cx="680" cy="175" rx="22" ry="10" fill="#c2410c"/>
+  <path d="M660 172 Q680 150 700 172" fill="#ea580c"/>
+  <path d="M680 158 Q675 140 680 128 Q685 140 680 158" fill="#fbbf24"/>
+  <!-- soft light -->
+  <circle cx="680" cy="128" r="16" fill="#fef08a" opacity="0.8"/>
+</svg>

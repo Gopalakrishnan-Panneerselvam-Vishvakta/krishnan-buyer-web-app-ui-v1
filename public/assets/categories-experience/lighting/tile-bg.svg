@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Twilight glow collections">
+  
+  <defs>
+    <linearGradient id="tile-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fffdf7"/>
+    </linearGradient>
+    <radialGradient id="tile-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tile-floorpool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tile-edge" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#tile-room)"/>
+  <circle cx="660" cy="70" r="120" fill="url(#tile-edge)" opacity="0.8"/>
+  <ellipse cx="400" cy="436" rx="320" ry="52" fill="url(#tile-floorpool)"/>
+  <g id="lighting-premium-glow" data-lighting-premium-art="v1" data-lighting-feel-good-art-v2="hub-tile" data-collection="hub-tile">
+    <g transform="translate(140 90) scale(0.92)">
+    <path d="M0 258h520" stroke="#78716c" stroke-width="4" opacity="0.45"/>
+    <ellipse cx="120" cy="258" rx="130" ry="26" fill="url(#tile-floorpool)"/>
+    <ellipse cx="400" cy="258" rx="120" ry="24" fill="url(#tile-floorpool)"/>
+    <circle cx="420" cy="80" r="160" fill="url(#tile-edge)" opacity="0.85"/>
+    <path d="M96 10v66M168 10v92" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M74 76h44l-8 26h-28z" fill="#fffdf7" stroke="#78716c" stroke-width="3"/>
+    <path d="M146 102h44l-8 26h-28z" fill="#fffdf7" stroke="#fbbf24" stroke-width="3"/>
+    <circle cx="96" cy="114" r="25.6" fill="url(#tile-pool)"/><circle cx="96" cy="114" r="8" fill="#fbbf24"/><circle cx="96" cy="114" r="3.36" fill="#ffffff"/><circle cx="168" cy="140" r="25.6" fill="url(#tile-pool)"/><circle cx="168" cy="140" r="8" fill="#fbbf24"/><circle cx="168" cy="140" r="3.36" fill="#ffffff"/>
+    <path d="M300 74h52l-9 32h-34z" fill="#fffdf7" stroke="#fbbf24" stroke-width="3"/>
+    <circle cx="326" cy="96" r="28.8" fill="url(#tile-pool)"/><circle cx="326" cy="96" r="9" fill="#fbbf24"/><circle cx="326" cy="96" r="3.78" fill="#ffffff"/>
+    <path d="M326 106v138" stroke="#78716c" stroke-width="5"/>
+    <path d="M298 252q28-12 56 0" fill="none" stroke="#78716c" stroke-width="5"/>
+    <rect x="404" y="196" width="84" height="58" rx="6" fill="#fffdf7" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M420 148h52l-10 36h-32z" fill="#fffdf7" stroke="#fbbf24" stroke-width="3"/>
+    <circle cx="446" cy="172" r="25.6" fill="url(#tile-pool)"/><circle cx="446" cy="172" r="8" fill="#fbbf24"/><circle cx="446" cy="172" r="3.36" fill="#ffffff"/>
+    <path d="M446 184v12" stroke="#78716c" stroke-width="4"/></g>
+  </g>
+  <rect x="0" y="474" width="800" height="6" fill="#fbbf24" opacity="0.85"/>
+  <!-- lighting-feel-good-art-v2 -->
+  <!-- lighting-feel-good-tile-v2 -->
+</svg>

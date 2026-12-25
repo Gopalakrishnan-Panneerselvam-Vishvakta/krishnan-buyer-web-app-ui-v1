@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Ceramic Planter">
+<rect width="800" height="800" fill="#fdf2f8"/>
+
+<rect x="300" y="380" width="200" height="160" rx="24" fill="#db2777"/>
+<path d="M300 400 Q400 340 500 400" fill="#db2777"/>
+<path d="M400 380 C340 260 280 220 300 170" stroke="#16a34a" stroke-width="18" fill="none" stroke-linecap="round"/>
+<path d="M400 380 C460 250 530 210 510 160" stroke="#22c55e" stroke-width="18" fill="none" stroke-linecap="round"/>
+<circle cx="295" cy="165" r="28" fill="#4ade80"/>
+<circle cx="515" cy="155" r="32" fill="#86efac"/>
+
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#fef3c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <rect width="800" height="360" fill="url(#grid)"/>
+  <circle cx="672" cy="140" r="150" fill="none" stroke="#d97706" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="672" cy="140" r="112" fill="#d97706" opacity="0.05"/>
+  <path d="M0 332 L800 332" stroke="#d97706" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M0 344 L800 344" stroke="#d97706" stroke-opacity="0.08" stroke-width="1"/>
+  <path d="M760 0 L800 0 L800 40 Z" fill="#d97706" opacity="0.16"/>
+  
+    <g transform="translate(548 58)" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M110 96 C82 96 66 120 66 142 C66 172 92 190 110 190 C128 190 154 172 154 142 C154 120 138 96 110 96 Z" fill="#fef3c7" />
+      <path d="M110 96 C104 80 104 66 110 50 C116 66 116 80 110 96 Z" fill="#d97706" fill-opacity="0.35" stroke-width="2" />
+      <path d="M110 214 L110 226 M74 206 L66 218 M146 206 L154 218" stroke-width="2" opacity="0.6" />
+      <path d="M30 84 A88 88 0 0 1 60 40" stroke-width="2" opacity="0.4" />
+      <path d="M190 84 A88 88 0 0 0 160 40" stroke-width="2" opacity="0.4" />
+      <circle cx="40" cy="150" r="3" fill="#d97706" stroke="none" opacity="0.6" />
+      <circle cx="184" cy="128" r="3" fill="#d97706" stroke="none" opacity="0.6" />
+    </g>
+  <!-- P3.1 enterprise art: festive-spiritual -->
+</svg>

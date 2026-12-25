@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img">
+<rect width="640" height="360" fill="#ede9fe"/>
+<rect x="0" y="260" width="640" height="100" fill="#c4b5fd"/>
+<!-- desk -->
+<rect x="120" y="210" width="280" height="24" rx="8" fill="#5b21b6"/>
+<rect x="140" y="234" width="18" height="70" rx="6" fill="#6d28d9"/>
+<rect x="360" y="234" width="18" height="70" rx="6" fill="#6d28d9"/>
+<!-- monitor -->
+<rect x="180" y="120" width="160" height="100" rx="12" fill="#4c1d95"/>
+<rect x="195" y="135" width="130" height="70" rx="6" fill="#a78bfa"/>
+<rect x="245" y="220" width="30" height="18" rx="4" fill="#7c3aed"/>
+<!-- lamp -->
+<rect x="450" y="150" width="14" height="90" rx="5" fill="#7c3aed"/>
+<path d="M420 150 Q457 210 494 150 Z" fill="#fbbf24"/>
+<circle cx="540" cy="80" r="28" fill="#fef08a"/>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Home Appliances collections">
+  
+  <defs>
+    <linearGradient id="hub-tile-utility" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hub-tile-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#hub-tile-utility)"/>
+  <circle cx="640" cy="96" r="180" fill="url(#hub-tile-wash)" opacity="0.6"/>
+  
+  <g stroke="#1d4ed8" stroke-width="1" opacity="0.04">
+    <path d="M88 0V480"/><path d="M176 0V480"/><path d="M264 0V480"/><path d="M352 0V480"/><path d="M440 0V480"/><path d="M528 0V480"/><path d="M616 0V480"/><path d="M704 0V480"/><path d="M792 0V480"/>
+    <path d="M0 88H800"/><path d="M0 176H800"/><path d="M0 264H800"/><path d="M0 352H800"/><path d="M0 440H800"/>
+  </g>
+  <g transform="translate(0 444)">
+  <path d="M0 8h800" stroke="#cbd5e1" stroke-width="5"/>
+  <path d="M0 28h800" stroke="#1d4ed8" stroke-width="4" opacity="0.55"/></g>
+  <g id="appliances-premium-showroom" data-appliances-premium-art="v1" data-appliances-feel-good-art-v2="hub-tile" data-collection="hub-tile">
+    <g transform="translate(120 88) scale(0.92)">
+    <path d="M0 270h420" stroke="#cbd5e1" stroke-width="6"/>
+    <rect x="24" y="92" width="78" height="148" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M24 144h78" stroke="#475569" stroke-width="3"/>
+    <path d="M88 108v18" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+    <rect x="128" y="124" width="88" height="112" rx="10" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <circle cx="172" cy="184" r="28" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M156 176q16 14 32 0" stroke="#3b82f6" stroke-width="3" fill="none"/>
+    <rect x="248" y="98" width="108" height="42" rx="10" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <path d="M260 124h84" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M272 148q8 8 0 18M304 148q8 8 0 18M336 148q8 8 0 18" stroke="#3b82f6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="378" y="112" width="58" height="120" rx="8" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+    <circle cx="407" cy="188" r="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.6"/></g>
+  </g>
+  <!-- appliances-feel-good-art-v2 -->
+  <!-- appliances-feel-good-tile-v2 -->
+</svg>

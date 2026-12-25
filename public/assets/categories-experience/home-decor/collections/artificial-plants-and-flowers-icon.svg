@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Artificial Plants &amp; Flowers">
+  
+  <defs>
+    <linearGradient id="icon-artificial-plants-and-flowers-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="55%" stop-color="#faf6f1"/>
+      <stop offset="100%" stop-color="#f2eadf"/>
+    </linearGradient>
+    <linearGradient id="icon-artificial-plants-and-flowers-mat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="100%" stop-color="#fdf1f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="280" fill="url(#icon-artificial-plants-and-flowers-paper)"/>
+  <g id="decor-premium-gallery" data-decor-premium-art="v1" data-decor-feel-good-art-v2="picture-frame-icon" data-collection="artificial-plants-and-flowers">
+    <g transform="translate(28 24)">
+      <rect x="-10" y="-10" width="204" height="252" fill="#7c4a3a" stroke="#5d372b" stroke-width="2"/>
+      <rect width="184" height="232" fill="url(#icon-artificial-plants-and-flowers-mat)"/>
+      <g transform="translate(12 12) scale(0.52)">
+        
+    <path d="M120 176v-52M120 130q-22-8-26-32q26 2 26 32zM120 118q22-10 24-36q-26 4-24 36z" fill="none" stroke="#4d7c0f" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="94" cy="96" r="7" fill="#be123c"/><circle cx="146" cy="80" r="7" fill="#fda4af"/>
+    <path d="M100 176h40l-6 20h-28z" fill="#7c4a3a"/>
+    <path d="M196 176v-40M196 144q-16-6-18-24q18 2 18 24zM196 138q16-8 18-26q-18 2-18 26z" fill="none" stroke="#4d7c0f" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="212" cy="110" r="6" fill="#d4a373"/>
+    <path d="M180 176h32l-5 16h-22z" fill="#d4a373"/>
+      </g>
+    </g>
+  </g>
+  <!-- decor-feel-good-icon-v2 -->
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img">
+<rect width="640" height="360" fill="#dbeafe"/>
+<rect x="0" y="240" width="640" height="120" fill="#93c5fd"/>
+<!-- house -->
+<path d="M120 230 L220 140 L320 230 Z" fill="#1d4ed8"/>
+<rect x="145" y="230" width="150" height="95" fill="#3b82f6"/>
+<rect x="195" y="265" width="50" height="60" rx="6" fill="#eff6ff"/>
+<rect x="160" y="250" width="28" height="28" rx="4" fill="#bfdbfe"/>
+<rect x="252" y="250" width="28" height="28" rx="4" fill="#bfdbfe"/>
+<!-- sofa hint -->
+<rect x="390" y="210" width="160" height="55" rx="18" fill="#0ea5e8"/>
+<rect x="400" y="185" width="55" height="40" rx="14" fill="#38bdf8"/>
+<rect x="485" y="185" width="55" height="40" rx="14" fill="#38bdf8"/>
+<circle cx="520" cy="90" r="36" fill="#fde68a"/>
+</svg>

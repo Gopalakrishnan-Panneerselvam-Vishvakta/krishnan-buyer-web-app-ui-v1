@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#e0e7ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.9"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <circle cx="472" cy="176" r="140" fill="#4338ca" opacity="0.06"/>
+  <circle cx="472" cy="176" r="140" fill="none" stroke="#4338ca" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="472" cy="176" r="172" fill="none" stroke="#4338ca" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M96 296 L620 296" stroke="#4338ca" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M40 310 L600 310" stroke="#4338ca" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M604 0 L640 0 L640 36 Z" fill="#4338ca" opacity="0.16"/>
+  
+    <g transform="translate(26 24)" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" opacity="0.6">
+      <path d="M0 8 L34 8 M0 20 L34 20 M0 32 L34 32"/>
+      <path d="M4 8 L4 2 M30 8 L30 2"/>
+    </g>
+  <g transform="translate(352 76)" fill="none" stroke="#4338ca" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <rect x="36" y="84" width="168" height="28" rx="12" fill="#e0e7ff"/>
+    <rect x="36" y="118" width="168" height="24" rx="10"/>
+    <rect x="36" y="148" width="168" height="20" rx="8" opacity="0.6"/>
+    <path d="M56 98 Q64 90 72 98 M96 98 Q104 90 112 98 M136 98 Q144 90 152 98 M176 98 Q184 90 192 98" stroke-width="2" opacity="0.6"/>
+    <path d="M168 46 L186 46 L170 64 L188 64" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- P3.2 chapter motif: mattresses → mattress (category) -->
+</svg>

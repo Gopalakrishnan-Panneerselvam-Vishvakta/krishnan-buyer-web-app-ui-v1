@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Entryway Furniture">
+  
+  <defs>
+    <linearGradient id="hero-entryway-furniture-room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="42%" stop-color="#eaeded"/>
+      <stop offset="100%" stop-color="#e7e5e4" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="hero-entryway-furniture-wash" cx="0.72" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#eaeded" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hero-entryway-furniture-plank" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#b45309" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-entryway-furniture-room)"/>
+  
+  <g stroke="#b45309" stroke-width="1" opacity="0.04">
+    <path d="M96 0V560"/><path d="M192 0V560"/><path d="M288 0V560"/><path d="M384 0V560"/><path d="M480 0V560"/><path d="M576 0V560"/><path d="M672 0V560"/><path d="M768 0V560"/><path d="M864 0V560"/><path d="M960 0V560"/><path d="M1056 0V560"/><path d="M1152 0V560"/><path d="M1248 0V560"/><path d="M1344 0V560"/><path d="M1440 0V560"/>
+    <path d="M0 96H1440"/><path d="M0 192H1440"/><path d="M0 288H1440"/><path d="M0 384H1440"/><path d="M0 480H1440"/>
+  </g>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-entryway-furniture-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#fef3c7" opacity="0.35"/>
+  <g transform="translate(0 512)">
+  <path d="M0 24h1440" stroke="#92400e" stroke-width="5" opacity="0.35"/>
+  <path d="M0 40h1440" stroke="#b45309" stroke-width="4" opacity="0.45"/></g>
+  <g id="furniture-premium-vignette" data-furniture-premium-art="v1" data-furniture-feel-good-art-v2="collection-chapter-hero" data-collection="entryway-furniture">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <rect x="20" y="128" width="280" height="14" rx="4" fill="#92400e" opacity="0.12"/>
+    <rect x="64" y="56" width="192" height="72" rx="4" fill="#b45309" opacity="0.65"/>
+    <rect x="80" y="72" width="48" height="40" rx="2" fill="#ffffff" opacity="0.2"/>
+    <rect x="200" y="48" width="40" height="80" rx="20" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <rect x="48" y="128" width="224" height="20" rx="3" fill="#92400e" opacity="0.4"/>
+    </g>
+  </g>
+  <!-- furniture-feel-good-art-v2 -->
+</svg>

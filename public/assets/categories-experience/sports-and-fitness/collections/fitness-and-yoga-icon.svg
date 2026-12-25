@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Fitness &amp; Yoga">
+  
+  <defs>
+    <linearGradient id="icon-fitness-and-yoga-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="icon-fitness-and-yoga-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-fitness-and-yoga-track)"/>
+  <rect x="16" y="28" width="248" height="104" rx="52" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="lane-capsule-icon" data-collection="fitness-and-yoga">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <rect x="76" y="98" width="20" height="60" rx="6" fill="#042f2e"/>
+    <rect x="100" y="110" width="14" height="36" rx="5" fill="#042f2e" opacity="0.8"/>
+    <rect x="118" y="122" width="88" height="12" rx="6" fill="#0f766e"/>
+    <rect x="210" y="110" width="14" height="36" rx="5" fill="#042f2e" opacity="0.8"/>
+    <rect x="228" y="98" width="20" height="60" rx="6" fill="#042f2e"/>
+    <path d="M92 182q68-24 140 0" stroke="#a3e635" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+  <!-- sports-feel-good-icon-v2 -->
+</svg>

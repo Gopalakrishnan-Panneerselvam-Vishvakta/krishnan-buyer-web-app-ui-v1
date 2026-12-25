@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Prayer Accessories">
+  
+  <defs>
+    <linearGradient id="icon-prayer-accessories-dawnsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbf5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="icon-prayer-accessories-halo" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="280" height="160" fill="url(#icon-prayer-accessories-dawnsky)"/>
+  <path d="M24 132 L24 52 Q140 8 256 52 L256 132 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+  <path d="M36 124 L36 58 Q140 22 244 58 L244 124 Z" fill="#fffbf5" stroke="#b45309" stroke-width="2.5" opacity="0.92"/>
+  <g id="spiritual-premium-sanctum" data-spiritual-premium-art="v1" data-spiritual-feel-good-art="spiritual-feel-good-art-v2" data-spiritual-feel-good-art-v2="toran-seal-icon" data-spiritual-feel-good-icon="spiritual-feel-good-icon-v2" data-collection="prayer-accessories">
+    <g transform="translate(36 34) scale(0.42)">
+      
+    <circle cx="150" cy="118" r="56" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="1 14" stroke-linecap="round"/>
+    <circle cx="150" cy="178" r="10" fill="#c2410c"/>
+    <path d="M150 188q-4 12 0 20q4-8 0-20z" fill="#f59e0b"/>
+    <rect x="216" y="96" width="56" height="72" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2.6"/>
+    <path d="M226 112h36M226 126h36M226 140h28" stroke="#b45309" stroke-width="2.6" opacity="0.75"/>
+    </g>
+  </g>
+  <!-- spiritual-feel-good-art-v2 -->
+  <!-- spiritual-feel-good-icon-v2 -->
+</svg>

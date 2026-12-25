@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fef3c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#d97706" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#d97706" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#d97706" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#d97706" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M78 40 L78 84" stroke-width="2.5"/>
+    <path d="M50 116 L106 116 L94 84 L62 84 Z" fill="#fef3c7"/>
+    <path d="M78 126 L70 138 M78 126 L86 138" stroke-width="2" opacity="0.5"/>
+    <path d="M186 40 L186 66" stroke-width="2.5"/>
+    <circle cx="186" cy="102" r="34" fill="#fef3c7"/>
+    <circle cx="186" cy="102" r="14"/>
+    <path d="M294 40 L294 94" stroke-width="2.5"/>
+    <path d="M266 128 Q294 158 322 128 L322 94 L266 94 Z" fill="#fef3c7"/>
+    <path d="M186 160 L186 176 M294 160 L294 176" stroke-width="2" opacity="0.5"/>
+    <path d="M40 216 L340 216" opacity="0.4"/>
+    <path d="M64 190 L72 198 M186 196 L186 206 M310 190 L302 198" stroke-width="2" opacity="0.5"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Set the mood in every room</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="314" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#d97706" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="294" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#d97706">PHILIPS</text>
+  </g>
+  <!-- sponsored dept banner: lighting / Philips -->
+</svg>

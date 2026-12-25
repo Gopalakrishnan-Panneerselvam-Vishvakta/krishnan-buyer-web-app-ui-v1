@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Wireless Headphones">
+  <rect width="800" height="800" fill="#f1f5f9"/>
+  <text x="400" y="400" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="32" font-weight="600">Wireless Headphones</text>
+  <text x="400" y="440" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="18">primary</text>
+</svg>

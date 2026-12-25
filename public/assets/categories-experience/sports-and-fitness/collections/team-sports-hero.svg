@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Team Sports">
+  
+  <defs>
+    <linearGradient id="hero-team-sports-track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfccb"/>
+      <stop offset="55%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#eaeded"/>
+    </linearGradient>
+    <radialGradient id="hero-team-sports-wash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d9f99d" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-team-sports-track)"/>
+  <circle cx="1160" cy="120" r="240" fill="url(#hero-team-sports-wash)" opacity="0.65"/>
+  <ellipse cx="720" cy="480" rx="420" ry="64" fill="#ccfbf1" opacity="0.35"/>
+  <g transform="translate(0 512)">
+    <path d="M0 20h1440" stroke="#0d9488" stroke-width="3" stroke-dasharray="26 18" opacity="0.35"/>
+    <path d="M0 40h1440" stroke="#a3e635" stroke-width="8" opacity="0.85"/></g>
+  <g id="sports-premium-stadium" data-sports-premium-art="v1" data-sports-feel-good-art-v2="collection-chapter-hero" data-collection="team-sports">
+    <g transform="translate(760 90) scale(1.35)">
+      
+    <circle cx="120" cy="112" r="42" fill="#ffffff"/>
+    <path d="M120 78l14 10l-5 17h-18l-5-17z" fill="#042f2e"/>
+    <path d="M96 84l-10 16M144 84l10 16M100 146l8-14M140 146l-8-14" stroke="#042f2e" stroke-width="3"/>
+    <path d="M206 70v100M186 70h40M186 170h40" stroke="#a3e635" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="206" cy="120" r="14" fill="#fb7185"/>
+    </g>
+  </g>
+  <!-- sports-feel-good-art-v2 -->
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-label="Kitchen Linen">
+  
+  <defs>
+    <linearGradient id="hero-board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4227"/>
+      <stop offset="60%" stop-color="#14351f"/>
+      <stop offset="100%" stop-color="#0f2917"/>
+    </linearGradient>
+    <linearGradient id="hero-fresh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="55%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#ecfccb"/>
+    </linearGradient>
+    <radialGradient id="hero-chalkwash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#bbf7d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#hero-fresh)"/>
+  
+  <path d="M0 504q360 -18 720 0t720 -4V560H0z" fill="#bbf7d0" opacity="0.4"/>
+  <path d="M60 526q-14 2-16 16q12 2 16-16z" fill="#15803d" opacity="0.75"/>
+  <circle cx="190" cy="534" r="9" fill="#ef4444" opacity="0.8"/><path d="M190 525q3-5 7-5" stroke="#15803d" stroke-width="2" fill="none"/>
+  <ellipse cx="320" cy="534" rx="11" ry="7" fill="#facc15" opacity="0.85"/>
+  <path d="M450 526q-14 2-16 16q12 2 16-16z" fill="#15803d" opacity="0.75"/>
+  <circle cx="580" cy="534" r="9" fill="#ef4444" opacity="0.8"/><path d="M580 525q3-5 7-5" stroke="#15803d" stroke-width="2" fill="none"/>
+  <ellipse cx="710" cy="534" rx="11" ry="7" fill="#facc15" opacity="0.85"/>
+  <path d="M840 526q-14 2-16 16q12 2 16-16z" fill="#15803d" opacity="0.75"/>
+  <circle cx="970" cy="534" r="9" fill="#ef4444" opacity="0.8"/><path d="M970 525q3-5 7-5" stroke="#15803d" stroke-width="2" fill="none"/>
+  <ellipse cx="1100" cy="534" rx="11" ry="7" fill="#facc15" opacity="0.85"/>
+  <path d="M1230 526q-14 2-16 16q12 2 16-16z" fill="#15803d" opacity="0.75"/>
+  <circle cx="1360" cy="534" r="9" fill="#ef4444" opacity="0.8"/><path d="M1360 525q3-5 7-5" stroke="#15803d" stroke-width="2" fill="none"/>
+  
+  <g id="kitchen-premium-market" data-kitchen-premium-art="v1" data-collection="kitchen-linen">
+    <g transform="translate(780 130) scale(1.35)">
+      
+    <ellipse cx="160" cy="168" rx="130" ry="9" fill="#bbf7d0" opacity="0.5"/>
+    <path d="M108 76h60l8 20v66h-76V96z" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+    <path d="M108 76q30-18 60 0" fill="none" stroke="#15803d" stroke-width="2"/>
+    <rect x="122" y="118" width="32" height="24" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6"/>
+    <path d="M138 76v-12" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M196 92q26-10 44 8q-6 26-30 24q-18-2-14-32z" fill="#fff" stroke="#15803d" stroke-width="2"/>
+    <path d="M204 100q16-6 28 6" stroke="#bbf7d0" stroke-width="3" fill="none"/>
+    <rect x="196" y="130" width="52" height="32" rx="6" fill="#fefce8" stroke="#15803d" stroke-width="2"/>
+    <path d="M204 138h36M204 148h36" stroke="#15803d" stroke-width="1.8" stroke-dasharray="2 5" opacity="0.7"/>
+    </g>
+  </g>
+  <!-- kitchen-feel-good-art-v2 -->
+</svg>

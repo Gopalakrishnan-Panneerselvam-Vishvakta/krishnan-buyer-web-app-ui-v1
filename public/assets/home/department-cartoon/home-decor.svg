@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img">
+<rect width="320" height="320" fill="#fdf2f8"/>
+<circle cx="160" cy="160" r="118" fill="#fbcfe8"/>
+<!-- vase + plant -->
+<rect x="130" y="175" width="60" height="70" rx="12" fill="#db2777"/>
+<path d="M130 185 Q160 155 190 185" fill="#be185d"/>
+<path d="M160 175 C140 120 110 100 120 80" stroke="#16a34a" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M160 175 C180 115 210 95 200 75" stroke="#22c55e" stroke-width="10" fill="none" stroke-linecap="round"/>
+<circle cx="118" cy="78" r="16" fill="#4ade80"/>
+<circle cx="202" cy="72" r="18" fill="#86efac"/>
+<circle cx="160" cy="110" r="14" fill="#22c55e"/>
+</svg>

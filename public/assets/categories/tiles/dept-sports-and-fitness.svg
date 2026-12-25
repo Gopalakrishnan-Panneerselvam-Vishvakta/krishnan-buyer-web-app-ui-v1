@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#dcfce7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#grid)"/>
+  <circle cx="560" cy="180" r="185" fill="#16a34a" opacity="0.06"/>
+  <circle cx="560" cy="180" r="185" fill="none" stroke="#16a34a" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="228" fill="none" stroke="#16a34a" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M756 0 L800 0 L800 44 Z" fill="#16a34a" opacity="0.16"/>
+  <g transform="translate(340 44)" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    
+    <rect x="28" y="96" width="26" height="72" rx="10" fill="#dcfce7"/>
+    <rect x="196" y="96" width="26" height="72" rx="10" fill="#dcfce7"/>
+    <rect x="62" y="114" width="126" height="36" rx="15"/>
+    <path d="M14 132 L28 132 M222 132 L236 132" stroke-width="2.5"/>
+    <circle cx="300" cy="120" r="40"/>
+    <path d="M300 80 L316 108 L308 136 L292 136 L284 108 Z" fill="#dcfce7" stroke-width="2"/>
+    <path d="M40 210 L96 210 L112 190 L128 218 L144 198 L332 198" stroke-width="2.5" opacity="0.6"/>
+  </g>
+  <text x="40" y="76" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" font-style="italic" fill="#334155">Movement that fits your day</text>
+  
+  <g transform="translate(40 100)">
+    <rect width="334" height="44" rx="22" fill="#ffffff" fill-opacity="0.92" stroke="#16a34a" stroke-opacity="0.25"/>
+    <text x="20" y="27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#64748b">In partnership with</text>
+    <text x="314" y="28" text-anchor="end" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="0.06em" fill="#16a34a">DECATHLON</text>
+  </g>
+  <!-- sponsored dept banner: sports-and-fitness / Decathlon -->
+</svg>

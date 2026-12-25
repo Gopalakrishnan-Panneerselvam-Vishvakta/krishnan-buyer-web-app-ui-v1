@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#fce7f3" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fce7f3" stop-opacity="0.9"/>
+    </linearGradient>
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#0f172a" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <circle cx="472" cy="176" r="140" fill="#ec4899" opacity="0.06"/>
+  <circle cx="472" cy="176" r="140" fill="none" stroke="#ec4899" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="472" cy="176" r="172" fill="none" stroke="#ec4899" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M96 296 L620 296" stroke="#ec4899" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M40 310 L600 310" stroke="#ec4899" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M604 0 L640 0 L640 36 Z" fill="#ec4899" opacity="0.16"/>
+  
+    <g transform="translate(26 24)" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" opacity="0.6">
+      <path d="M0 8 L34 8 M0 20 L34 20 M0 32 L34 32"/>
+      <path d="M4 8 L4 2 M30 8 L30 2"/>
+    </g>
+  <g transform="translate(352 76)" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <rect x="76" y="70" width="88" height="110" rx="18" fill="#fce7f3"/>
+    <rect x="92" y="92" width="56" height="52" rx="8" fill="#fff"/>
+    <path d="M120 134 C108 122 112 106 120 114 C128 106 132 122 120 134 Z" fill="#ec4899" fill-opacity="0.35" stroke-width="2"/>
+    <path d="M154 70 L168 52" stroke-width="2"/>
+    <circle cx="171" cy="49" r="3.5" fill="#ec4899" stroke="none"/>
+    <path d="M180 86 A26 26 0 0 1 188 106 M192 76 A40 40 0 0 1 202 108" stroke-width="2" opacity="0.5"/>
+    <circle cx="120" cy="162" r="6"/>
+  </g>
+  <!-- P3.2 chapter motif: monitor-comfort → babymonitor (category) -->
+</svg>
